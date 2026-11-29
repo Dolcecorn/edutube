@@ -1010,26 +1010,9 @@
       "foto": "noche-vespucio-vertical.jpg"
     },
     {
-      "fecha": "2026-11-30 18:30",
-      "tipo": "reel",
-      "tema": "Primeros auxilios ante un sangrado nasal",
-      "foto": "dron-equipo-toldo-evento.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "punto-atencion-ruta-vertical.jpg",
-        "clinica-atardecer-balizas.jpg",
-        "clinica-dia-dos-ambulancias.jpg"
-      ],
-      "clips": [
-        "dron-equipo-toldo-evento.mp4",
-        "noche-autopista-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-11-30 11:30",
       "tipo": "historia",
-      "tema": "Primeros auxilios ante una posible baja de azúcar",
+      "tema": "Traslados a curaciones",
       "foto": "noche-clinica-las-condes-vertical.jpg"
     },
     {
@@ -1041,7 +1024,7 @@
     {
       "fecha": "2026-11-30 20:30",
       "tipo": "historia",
-      "tema": "Primeros auxilios ante una torcedura de tobillo",
+      "tema": "Traslado a controles de traumatología",
       "foto": "noche-costanera-vertical.jpg"
     }
   ]

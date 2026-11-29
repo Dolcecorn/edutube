@@ -1,8 +1,8 @@
 {
-  "tema": "Primeros auxilios ante una posible baja de azúcar",
-  "etiqueta": "PRIMEROS AUXILIOS",
-  "gancho": "¿Baja de azúcar? Actúa así",
-  "texto": "Si está consciente y puede tragar, ofrece jugo o bebida azucarada. Espera 15 minutos. Si no responde, no des nada por boca: llama al 131.",
-  "llamado": "Cotiza un traslado programado",
+  "tema": "Traslados a curaciones",
+  "etiqueta": "SERVICIO",
+  "gancho": "¿Curaciones varias veces por semana?",
+  "texto": "Te llevamos a tus curaciones en camilla o silla de ruedas, con TENS a bordo. Coordina tus horarios con anticipación.",
+  "llamado": "Agenda tus traslados",
   "foto": "noche-clinica-las-condes-vertical.jpg"
 }
