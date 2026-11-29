@@ -357,6 +357,20 @@ def elegir_clips(historial, n):
     return orden[:n]
 
 
+def elegir_apertura(historial):
+    """Clip que abre el reel, en rotación FIFO: el que lleva más tiempo sin abrir (primero los que nunca abrieron)."""
+    disponibles = [v["archivo"] for v in diseno.videos()]
+    abiertos = []   # más reciente primero
+    for h in reversed(historial):
+        v = (h.get("foto") or "").split("+")[0]
+        if h.get("tipo") == "reel" and v.endswith(".mp4") and v not in abiertos:
+            abiertos.append(v)
+    nunca = [v for v in disponibles if v not in abiertos]
+    if nunca:
+        return nunca[0]
+    return max(disponibles, key=abiertos.index) if disponibles else None
+
+
 def slug(texto):
     t = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:40]
@@ -445,7 +459,9 @@ def crear(m, estado, tipo, dia, hora, salida, pub=None):
         por = max(2, int(m.get("clips_por_escena", 2)))     # clips encadenados en cada escena con video
         destacado = m.get("video_destacado")                 # clip que aparece en todas las escenas con video
         if por == 2 and not destacado:
-            clips = elegir_clips(estado["historial"], max(3, 2 * n_esc - 1))
+            apertura = elegir_apertura(estado["historial"])   # la portada rota en orden FIFO entre todos los clips
+            resto = [v for v in elegir_clips(estado["historial"], 99) if v != apertura]
+            clips = ([apertura] if apertura else []) + resto[:max(3, 2 * n_esc - 1) - 1]
         else:
             clips = [v for v in elegir_clips(estado["historial"], por * n_esc + 1) if v != destacado]
         if clips:
@@ -463,7 +479,7 @@ def crear(m, estado, tipo, dia, hora, salida, pub=None):
             if por == 2 and not destacado:   # comportamiento original (AHP)
                 c.laminas[0].foto = cadena(0, 1)
                 for j, k in enumerate(elegidas):
-                    c.laminas[k].foto = cadena(2, 0) if n_esc == 2 else cadena(2 * j + 2, 2 * j + 3)
+                    c.laminas[k].foto = cadena(2, 1) if n_esc == 2 else cadena(2 * j + 2, 2 * j + 3)
             else:
                 propios = por - (1 if destacado else 0)
                 for j, k in enumerate([0] + elegidas):
