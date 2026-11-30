@@ -2,31 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-06 20:30",
-      "tipo": "historia",
-      "tema": "Cobertura para actividades solidarias por Teletón 2026",
-      "foto": "evento-ciclistas-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-07 09:00",
-      "tipo": "post",
-      "tema": "Teletón 2026: dona por canales oficiales y evita fraudes",
-      "foto": "equipo-toldo-dos-ambulancias.jpg",
-      "fotos": []
-    },
-    {
-      "fecha": "2026-11-07 11:30",
-      "tipo": "historia",
-      "tema": "Teletón 2026: espacios accesibles",
-      "foto": "punto-atencion-ruta-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-07 15:30",
-      "tipo": "historia",
-      "tema": "Teletón 2026: traslados inclusivos a rehabilitación",
-      "foto": "noche-hospital-puerta-abierta-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-07 20:30",
       "tipo": "historia",
       "tema": "Traslados de ida y vuelta con espera para controles, diálisis y rehabilitación",
@@ -1043,6 +1018,41 @@
         "noche-ciudad-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-01 18:30",
+      "tipo": "reel",
+      "tema": "Cobertura sanitaria para celebraciones y eventos de fin de año",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "evento-ciclistas-vertical.jpg",
+        "clinica-dia-vertical.jpg",
+        "clinica-dia-dos-ambulancias.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-clinica-las-condes-dron.mp4",
+        "noche-ciudad-frente.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-01 11:30",
+      "tipo": "historia",
+      "tema": "Cobertura sanitaria para peregrinaciones",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-01 15:30",
+      "tipo": "historia",
+      "tema": "Traslado programado de altas médicas",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-01 20:30",
+      "tipo": "historia",
+      "tema": "Cobertura de eventos de fin de año",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }
