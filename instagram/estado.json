@@ -1026,6 +1026,22 @@
       "tipo": "historia",
       "tema": "Traslados a exámenes de imágenes",
       "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-02 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: cobertura sanitaria para tu grupo",
+      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "equipo-toldo-cerros-vertical.jpg",
+        "punto-atencion-ruta-vertical.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-autopista-frente.mp4",
+        "noche-autopista-trasera.mp4",
+        "noche-ciudad-frente.mp4"
+      ]
     }
   ]
 }
