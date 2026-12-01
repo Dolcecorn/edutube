@@ -1010,39 +1010,22 @@
       "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
-      "fecha": "2026-12-02 18:30",
-      "tipo": "reel",
-      "tema": "Peregrinación a Lo Vásquez: reconocer señales de agotamiento por calor",
-      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "equipo-toldo-cerros-vertical.jpg",
-        "noche-costanera-vertical.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ],
-      "clips": [
-        "noche-ciudad-frente.mp4",
-        "noche-autopista-trasera.mp4",
-        "noche-autopista-frente.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-02 11:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: cuidado de los pies",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados desde hogares de adultos mayores",
+      "foto": "noche-vespucio-vertical.jpg"
     },
     {
       "fecha": "2026-12-02 15:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: caminar visible y planificar el traslado",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
+      "tema": "Traslados a diálisis",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
     },
     {
       "fecha": "2026-12-02 20:30",
       "tipo": "historia",
-      "tema": "Hidratación en la peregrinación a Lo Vásquez",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslados a exámenes de imágenes",
+      "foto": "interior-ambulancia-camilla.jpg"
     }
   ]
 }
