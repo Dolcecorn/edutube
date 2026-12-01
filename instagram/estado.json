@@ -2,51 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-07 20:30",
-      "tipo": "historia",
-      "tema": "Traslados de ida y vuelta con espera para controles, diálisis y rehabilitación",
-      "foto": "puerto-crucero-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-06 11:40",
-      "tipo": "historia",
-      "tema": "Qué incluye cada traslado con Ambulancias AHP",
-      "foto": "evento-downhill-ninos-1.jpg"
-    },
-    {
-      "fecha": "2026-11-06 18:30",
-      "tipo": "reel",
-      "tema": "Teletón e inclusión: acompañamiento durante traslados de rehabilitación",
-      "foto": "dron-equipo-toldo-evento.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "noche-urgencias-centro-medico-vertical.jpg",
-        "punto-atencion-ruta-vertical.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ],
-      "clips": [
-        "dron-equipo-toldo-evento.mp4",
-        "noche-autopista-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ]
-    },
-    {
-      "fecha": "2026-11-07 18:30",
-      "tipo": "reel",
-      "tema": "Teletón: planifica tu traslado en ambulancia",
-      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
-      "fotos": [
-        "clinica-dia-angulo-bajo.jpg",
-        "interior-ambulancia-camilla.jpg",
-        "evento-downhill-ninos-5.jpg"
-      ],
-      "clips": [
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-11-08 09:00",
       "tipo": "carrusel",
       "tema": "Caída de un adulto mayor en casa: checklist para actuar",
@@ -1053,6 +1008,41 @@
       "tipo": "historia",
       "tema": "Acompañante en traslados programados",
       "foto": "noche-frente-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-02 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: reconocer señales de agotamiento por calor",
+      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "equipo-toldo-cerros-vertical.jpg",
+        "noche-costanera-vertical.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-ciudad-frente.mp4",
+        "noche-autopista-trasera.mp4",
+        "noche-autopista-frente.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-02 11:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: cuidado de los pies",
+      "foto": "evento-ciclistas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-02 15:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: caminar visible y planificar el traslado",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-02 20:30",
+      "tipo": "historia",
+      "tema": "Hidratación en la peregrinación a Lo Vásquez",
+      "foto": "punto-atencion-ruta-vertical.jpg"
     }
   ]
 }
