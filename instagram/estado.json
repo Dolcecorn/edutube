@@ -1006,39 +1006,22 @@
       ]
     },
     {
-      "fecha": "2026-12-03 18:30",
-      "tipo": "reel",
-      "tema": "Peregrinación a Lo Vásquez: señales de agotamiento y trabajo del equipo",
-      "foto": "noche-autopista-frente.mp4+noche-clinica-las-condes-dron.mp4",
-      "fotos": [
-        "equipo-toldo-dos-ambulancias.jpg",
-        "clinica-dia-vertical.jpg",
-        "noche-costanera-vertical.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4",
-        "dron-equipo-toldo-evento.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-03 11:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: caminar con visibilidad y planificar traslados",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados a quimioterapia y radioterapia",
+      "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-03 15:30",
       "tipo": "historia",
       "tema": "Peregrinación a Lo Vásquez: cuidado de pies",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
       "fecha": "2026-12-03 20:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: hidratación y calor",
-      "foto": "equipo-toldo-ruta-vertical.jpg"
+      "tema": "Viajes a controles en Santiago desde la Quinta Región",
+      "foto": "noche-costanera-vertical.jpg"
     }
   ]
 }
