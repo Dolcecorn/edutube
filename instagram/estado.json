@@ -1022,6 +1022,22 @@
       "tipo": "historia",
       "tema": "Viajes a controles en Santiago desde la Quinta Región",
       "foto": "noche-costanera-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-03 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: caminar visible de noche por la Ruta 68",
+      "foto": "noche-autopista-frente.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "equipo-toldo-dos-ambulancias.jpg",
+        "punto-atencion-ruta-vertical.jpg",
+        "clinica-dia-dos-ambulancias.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }
