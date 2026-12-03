@@ -2,42 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-08 20:30",
-      "tipo": "historia",
-      "tema": "Seguridad vial familiar: silla infantil adecuada para cada viaje",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-09 09:00",
-      "tipo": "post",
-      "tema": "Primeros auxilios ante un golpe de calor",
-      "foto": "evento-downhill-ninos-4.jpg",
-      "fotos": [],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-09 18:30",
-      "tipo": "reel",
-      "tema": "Primeros auxilios ante un sangrado nasal",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "equipo-toldo-ruta-vertical.jpg",
-        "noche-costanera-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ]
-    },
-    {
-      "fecha": "2026-11-09 11:30",
-      "tipo": "historia",
-      "tema": "Primeros auxilios ante una quemadura térmica leve",
-      "foto": "interior-ambulancia-camilla.jpg"
-    },
-    {
       "fecha": "2026-11-09 15:30",
       "tipo": "historia",
       "tema": "Primeros auxilios ante un corte con sangrado",
@@ -1038,6 +1002,41 @@
         "noche-autopista-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-04 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: hidratación y señales de agotamiento",
+      "foto": "noche-autopista-trasera.mp4+noche-ciudad-frente.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias-palmeras.jpg",
+        "evento-ciclistas-vertical.jpg",
+        "clinica-dia-vertical.jpg"
+      ],
+      "clips": [
+        "noche-autopista-trasera.mp4",
+        "noche-ciudad-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-04 11:30",
+      "tipo": "historia",
+      "tema": "Traslados programados para pacientes no críticos",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-04 15:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: protección frente al calor",
+      "foto": "evento-ciclistas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-04 20:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: punto de encuentro para grupos",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }
