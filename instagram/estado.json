@@ -2,35 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-09 15:30",
-      "tipo": "historia",
-      "tema": "Primeros auxilios ante un corte con sangrado",
-      "foto": "noche-urgencias-centro-medico-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-09 20:30",
-      "tipo": "historia",
-      "tema": "Primeros auxilios ante una baja de azúcar",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-10 09:00",
-      "tipo": "carrusel",
-      "tema": "Checklist para contratar un traslado en ambulancia",
-      "foto": "evento-downhill-ninos-5.jpg",
-      "fotos": [
-        "clinica-dia-dos-ambulancias-palmeras.jpg",
-        "clinica-dia-angulo-bajo.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ]
-    },
-    {
-      "fecha": "2026-11-10 11:30",
-      "tipo": "historia",
-      "tema": "Traslado de pacientes con acompañante",
-      "foto": "noche-costanera-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-10 15:30",
       "tipo": "historia",
       "tema": "Traslado de pacientes que no pueden viajar en auto",
@@ -1036,6 +1007,41 @@
         "noche-ciudad-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-05 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: hidratarse durante el trayecto",
+      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
+      "fotos": [
+        "punto-atencion-ruta-vertical.jpg",
+        "equipo-toldo-ruta-vertical.jpg",
+        "noche-clinica-las-condes-vertical.jpg"
+      ],
+      "clips": [
+        "noche-clinica-las-condes-dron.mp4",
+        "noche-autopista-frente.mp4",
+        "dron-equipo-toldo-evento.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-05 11:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: señales de agotamiento por calor",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-05 15:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: organización para grupos",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-05 20:30",
+      "tipo": "historia",
+      "tema": "Traslado programado de regreso después de Lo Vásquez",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
     }
   ]
 }
