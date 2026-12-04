@@ -1025,6 +1025,22 @@
       "tipo": "historia",
       "tema": "Traslado para una cirugía programada",
       "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-05 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez con adultos mayores y niños",
+      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
+      "fotos": [
+        "punto-atencion-ruta-vertical.jpg",
+        "equipo-toldo-cerros-vertical.jpg",
+        "clinica-dia-dos-ambulancias.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }
