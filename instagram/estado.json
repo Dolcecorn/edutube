@@ -1009,38 +1009,21 @@
       ]
     },
     {
-      "fecha": "2026-12-05 18:30",
-      "tipo": "reel",
-      "tema": "Peregrinación a Lo Vásquez: hidratarse durante el trayecto",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "punto-atencion-ruta-vertical.jpg",
-        "equipo-toldo-ruta-vertical.jpg",
-        "noche-clinica-las-condes-vertical.jpg"
-      ],
-      "clips": [
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-autopista-frente.mp4",
-        "dron-equipo-toldo-evento.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-05 11:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: señales de agotamiento por calor",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Comienza la peregrinación a Lo Vásquez",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
       "fecha": "2026-12-05 15:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: organización para grupos",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
+      "tema": "Traslados tras una cirugía de cadera o rodilla",
+      "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-05 20:30",
       "tipo": "historia",
-      "tema": "Traslado programado de regreso después de Lo Vásquez",
+      "tema": "Traslado para una cirugía programada",
       "foto": "noche-clinica-las-condes-vertical.jpg"
     }
   ]
