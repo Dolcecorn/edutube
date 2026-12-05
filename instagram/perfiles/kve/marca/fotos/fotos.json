@@ -1,0 +1,72 @@
+[
+  {
+    "archivo": "red-nodos.jpg",
+    "descripcion": "Red de nodos conectados con luces magenta y naranja (inteligencia artificial, automatización, integraciones, tecnología en general)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "navegador-web.jpg",
+    "descripcion": "Ventana de navegador con un sitio web en construcción (desarrollo web, sitios corporativos, landing pages, presencia digital)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "codigo.jpg",
+    "descripcion": "Símbolos de código </> con líneas de programación (desarrollo de software a medida, full stack, sistemas de gestión)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "movil.jpg",
+    "descripcion": "Teléfono con una página adaptada a móvil y un botón de acción (sitio responsive, landing page, conversión, WhatsApp)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "chat-bot.jpg",
+    "descripcion": "Burbujas de conversación y un pequeño robot (chatbots, atención automática por WhatsApp, empleados virtuales con IA)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "flujo-automatizacion.jpg",
+    "descripcion": "Diagrama de flujo con cajas conectadas (automatización de procesos, reservas, cotizaciones, integraciones entre sistemas)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "servidores.jpg",
+    "descripcion": "Rack de servidores con luces de estado (infraestructura TI, administración de servidores Linux, soporte, continuidad)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "nube.jpg",
+    "descripcion": "Nube conectada a varios equipos (cloud computing, AWS, migraciones, respaldos, hosting)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "graficos.jpg",
+    "descripcion": "Gráfico de barras y línea en alza (marketing digital, Meta Ads, métricas, resultados, captación de clientes)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "diana.jpg",
+    "descripcion": "Diana con una flecha en el centro (estrategia, público objetivo, campañas publicitarias, objetivos comerciales)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "calendario-reservas.jpg",
+    "descripcion": "Calendario con horas tomadas y un visto (automatización de reservas y agendamiento, planificación, contenido mensual)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "capas-virtualizacion.jpg",
+    "descripcion": "Capas apiladas en perspectiva (virtualización VMware, arquitectura de sistemas, integración de ERP como Odoo o SAP)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "escudo.jpg",
+    "descripcion": "Escudo con un visto (mantención, respaldos, seguridad, soporte tecnológico, continuidad operativa)",
+    "orientacion": "vertical"
+  },
+  {
+    "archivo": "ondas.jpg",
+    "descripcion": "Ondas de luz magenta, violeta y naranja (portada genérica, marca KVE, transformación digital, innovación)",
+    "orientacion": "vertical"
+  }
+]

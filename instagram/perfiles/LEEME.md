@@ -3,7 +3,7 @@
 El código de `instagram/` es compartido. Cada empresa tiene su carpeta con marca, calendario, estado y colas:
 
 - **Ambulancias AHP** (perfil `ahp`, el original): `instagram/` directamente.
-- **Otras empresas**: `instagram/perfiles/<perfil>/` (ej. `legalmain`).
+- **Otras empresas**: `instagram/perfiles/<perfil>/` (ej. `legalmain`, `kve` = KVE Design Studio).
 
 Se elige con la variable `PERFIL` (por defecto `ahp`):
 

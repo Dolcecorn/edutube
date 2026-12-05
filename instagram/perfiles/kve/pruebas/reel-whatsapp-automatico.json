@@ -1,0 +1,12 @@
+{
+  "tema": "¿Respondes lo mismo por WhatsApp todo el día? Automatízalo",
+  "laminas": [
+    {"titulo": "¿Respondes lo mismo por WhatsApp todo el día?", "texto": "Precios, horarios, dirección, disponibilidad. Las mismas preguntas, una y otra vez.", "foto": "chat-bot.jpg", "locucion": ""},
+    {"titulo": "Haz la lista de tus 10 preguntas frecuentes", "texto": "Revisa tus chats de la última semana: casi siempre se repiten las mismas consultas.", "foto": "flujo-automatizacion.jpg", "locucion": ""},
+    {"titulo": "Un chatbot responde al instante, a cualquier hora", "texto": "Contesta lo frecuente, toma nombre y necesidad del cliente, y no deja consultas sin respuesta fuera de horario.", "foto": "red-nodos.jpg", "locucion": ""},
+    {"titulo": "Lo complejo sigue pasando a una persona", "texto": "Cuando la consulta lo requiere, el chat deriva a tu equipo con los datos ya ordenados.", "foto": "calendario-reservas.jpg", "locucion": ""},
+    {"titulo": "Automatiza tu WhatsApp con KVE Design Studio", "texto": "Cotiza tu chatbot: +56 9 4231 5662 · kvedesignstudio.cl", "foto": "movil.jpg", "locucion": ""}
+  ],
+  "descripcion": "¿Cuántas veces al día respondes \"¿cuál es el precio?\" o \"¿a qué hora atienden?\"\n\nSi tu negocio recibe consultas por WhatsApp, lo más probable es que la mayoría se repitan. Ese tiempo lo puedes recuperar.\n\nUn chatbot bien configurado responde las preguntas frecuentes al instante, toma los datos del cliente y deriva a tu equipo lo que necesita atención personal. Y sigue funcionando fuera de horario.\n\nPrimer paso: revisa tus chats de la última semana y anota las 10 preguntas que más se repiten.\n\nEn KVE Design Studio diseñamos e implementamos chatbots e integraciones de WhatsApp para pymes. Escríbenos y cotiza el tuyo.",
+  "hashtags": ["#Chatbot", "#WhatsAppBusiness", "#Automatización", "#InteligenciaArtificial", "#Pymes", "#Emprendedores", "#AtenciónAlCliente", "#Chile", "#TecnologíaParaEmpresas"]
+}
