@@ -1033,6 +1033,22 @@
       "tipo": "historia",
       "tema": "Traslados de personas con demencia a sus controles",
       "foto": "noche-frente-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-06 18:30",
+      "tipo": "reel",
+      "tema": "Visitar el Santuario de Lo Vásquez en silla de ruedas o camilla",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-ciudad-frente.mp4",
+      "fotos": [
+        "interior-ambulancia-camilla.jpg",
+        "equipo-toldo-dos-ambulancias.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-trasera.mp4",
+        "noche-ciudad-frente.mp4"
+      ]
     }
   ]
 }
