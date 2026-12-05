@@ -1,0 +1,79 @@
+{
+  "nombre": "KVE Design Studio",
+  "usuario": "@kvedesignstudio",
+  "pais": "Chile",
+  "rubro": "empresa chilena de tecnología: desarrollo web, marketing digital, automatización con IA e infraestructura TI para empresas",
+  "telefono": "+56 9 4231 5662",
+  "web": "kvedesignstudio.cl",
+  "colores": {
+    "principal": "#0E0620",
+    "acento": "#F800F8",
+    "claro": "#FFFFFF",
+    "oscuro": "#0E0620",
+    "borde_boton": "#FF600B"
+  },
+  "tono": "Moderno, cercano y técnico sin ser enredado. Una empresa de tecnología que explica a dueños de pymes y emprendedores cómo digitalizar, automatizar y ordenar su operación, con ejemplos concretos del día a día de un negocio. Trato de tú, frases cortas, cero humo: nada de 'revoluciona tu negocio' ni promesas de resultados.",
+  "publico": "dueños y equipos de pymes, emprendedores y empresas de todo Chile (atención online) que necesitan un sitio web, vender más por redes sociales, automatizar la atención y las reservas, o tener una infraestructura TI confiable",
+  "servicios": [
+    "Desarrollo web y presencia digital: sitios corporativos, landing pages, dominios, hosting y correos corporativos, SEO básico y mantención de sitios",
+    "Marketing digital: community management, diseño de publicaciones y contenido, gestión de redes sociales, campañas en Meta Ads y estrategias de captación de clientes",
+    "Automatización e inteligencia artificial: chatbots para empresas, integración de WhatsApp, automatización de reservas y cotizaciones, sistemas de gestión y soluciones de IA aplicadas a procesos comerciales",
+    "Infraestructura y servicios TI: administración de servidores Linux, cloud computing y AWS, virtualización VMware, soporte y mantención de infraestructura, implementación y documentación de sistemas",
+    "Software a medida e integraciones: desarrollo full stack e integración con ERP como Odoo y SAP Business One"
+  ],
+  "reglas": [
+    "KVE Design Studio es una empresa de tecnología, no solo una agencia de diseño: muestra capacidad técnica (desarrollo, automatización, infraestructura) además de diseño y marketing.",
+    "Habla solo de los servicios de la lista. No inventes clientes, casos, cifras, porcentajes de mejora, plazos, precios ni reseñas; no nombres clientes ni proyectos.",
+    "El nombre de la marca va siempre completo: 'KVE Design Studio', nunca 'KVE' solo.",
+    "Cada pieza aporta algo concreto y útil para un dueño de pyme: un error frecuente, una señal de que algo falla, una pregunta que conviene hacerse o 2 a 4 pasos accionables. Nada vago ni obvio.",
+    "Explica la tecnología en términos de negocio (tiempo, clientes, orden, continuidad), sin jerga innecesaria; si usas un término técnico (hosting, DNS, servidor, API), explícalo en pocas palabras.",
+    "El llamado a la acción invita a cotizar o conversar con KVE Design Studio (WhatsApp, teléfono o sitio web). Nunca 'sigue la cuenta'."
+  ],
+  "voz": "voz en off cercana y segura, de alguien que trabaja en tecnología en Chile. Frases cortas (8 a 15 palabras), una idea por frase, trato de tú, conectores naturales ('ojo', 'lo primero es', 'y algo clave'). Sin garabatos ni modismos fuertes.",
+  "nota_fotos": "Los fondos son ilustraciones 3D de vidrio y neón diseñadas en Canva (robot de chat, sitio web y móvil, servidores y nube, megáfono de marketing, calendario de reservas, cerebro de IA, código, correo, escudo, panel de gestión), sin texto: elige la que calce con la idea de cada lámina.",
+  "ideas_historias": [
+    "señal concreta de que un negocio necesita automatizar algo (por ejemplo responder lo mismo por WhatsApp todo el día)",
+    "dato práctico sobre sitios web, dominios, correos corporativos o redes sociales que un emprendedor suele pasar por alto",
+    "servicio de KVE Design Studio con un beneficio claro y un llamado a cotizar",
+    "pregunta frecuente de pymes sobre tecnología con una respuesta breve"
+  ],
+  "llamado_defecto": "Cotiza tu proyecto",
+  "cta_cierre": "Conversemos",
+  "temas": [
+    "Sitio web que vende: estructura, velocidad, botón de WhatsApp, formularios, SEO básico y mantención",
+    "Dominio, hosting y correo corporativo: por qué importan, errores frecuentes y cómo ordenarlos",
+    "Landing pages para campañas: qué debe tener una página que convierte visitas en contactos",
+    "Redes sociales y community management: planificación, contenido útil, constancia y respuesta a mensajes",
+    "Meta Ads: objetivos, público, presupuesto de prueba y cómo medir si una campaña funciona",
+    "Chatbots y WhatsApp: responder preguntas frecuentes, tomar datos y derivar a una persona",
+    "Automatizar reservas, agendamiento y cotizaciones para no perder clientes fuera de horario",
+    "Inteligencia artificial aplicada a procesos comerciales de una pyme, con ejemplos concretos",
+    "Sistemas de gestión y ERP (Odoo, SAP Business One): ordenar ventas, inventario y clientes",
+    "Servidores Linux, respaldos y continuidad: qué pasa si falla el servidor de tu empresa",
+    "Cloud y AWS: cuándo conviene llevar sistemas a la nube y qué revisar antes de migrar",
+    "Virtualización VMware y soporte TI: aprovechar mejor los equipos y documentar la infraestructura",
+    "Software a medida e integraciones: conectar herramientas para dejar de copiar datos a mano"
+  ],
+  "hashtags_fijos": [
+    "#KVEDesignStudio",
+    "#TransformaciónDigital"
+  ],
+  "modelo_openai": "gpt-5.6-luna",
+  "modelo": "claude-opus-5-5",
+  "horarios": [
+    "19:30"
+  ],
+  "horarios_historias": [
+    "11:00",
+    "15:00",
+    "20:00"
+  ],
+  "historias_video": true,
+  "degradado_continuo": true,
+  "estilo_video": "premium",
+  "estilo_musica": "deep_house",
+  "cta_abierto": false,
+  "pronunciacion": {
+    "KVE": "ka ve e"
+  }
+}

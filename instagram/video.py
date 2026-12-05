@@ -433,7 +433,7 @@ def reel(escenas, destino, voz=None, musica=None, locuciones=None, especial=None
         d.rectangle([0, 0, int(W * t / total), 10], fill=cyan + (255,))
         # pie rojo con teléfono (dentro de la zona segura)
         yb = ZONA_INF + 20
-        txt = "☎ " + m["telefono"] if m.get("telefono") else (m.get("web") or m["usuario"])
+        txt = diseno.icono_tel(diseno._fuente(True, 40)) + m["telefono"] if m.get("telefono") else (m.get("web") or m["usuario"])
         ancho = max(520 if m.get("telefono") else 0, int(d.textlength(txt, font=f_pie)) + 50)
         borde = _hex(m["colores"]["borde_boton"]) + (255,) if m["colores"].get("borde_boton") else None
         d.rounded_rectangle([MARGEN - 20, yb, MARGEN + ancho, yb + 70], radius=35, fill=rojo + (255,),
