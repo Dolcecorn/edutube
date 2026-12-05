@@ -74,5 +74,23 @@
     "descripcion": "Ilustración 3D de un robot amable dentro de una burbuja de chat de vidrio, con burbujas y luces magenta (chatbots, atención automática por WhatsApp, IA para atender clientes)",
     "orientacion": "vertical",
     "origen": "canva"
+  },
+  {
+    "archivo": "canva-web-movil.jpg",
+    "descripcion": "Ilustración 3D de vidrio y neón de un sitio web en un navegador junto a un teléfono con la versión móvil (desarrollo web, sitios corporativos, landing pages, sitio responsive)",
+    "orientacion": "vertical",
+    "origen": "canva"
+  },
+  {
+    "archivo": "canva-servidores-nube.jpg",
+    "descripcion": "Ilustración 3D de un rack de servidores con una nube encima, luces violeta (infraestructura TI, servidores Linux, cloud y AWS, respaldos, hosting)",
+    "orientacion": "vertical",
+    "origen": "canva"
+  },
+  {
+    "archivo": "canva-megafono-marketing.jpg",
+    "descripcion": "Ilustración 3D de neón de un megáfono con un corazón y un gráfico de barras en alza (marketing digital, redes sociales, Meta Ads, captación de clientes)",
+    "orientacion": "vertical",
+    "origen": "canva"
   }
 ]
