@@ -142,5 +142,47 @@
     "descripcion": "Panel de gestión con gráficos y engranajes conectados (sistemas de gestión, ERP como Odoo o SAP Business One, integraciones, métricas)",
     "orientacion": "vertical",
     "origen": "canva"
+  },
+  {
+    "archivo": "ref-ajedrez-estrategia.jpg",
+    "descripcion": "Rey de ajedrez de vidrio violeta sobre anillos de luz (estrategia, entender el negocio, diagnóstico, planificación, decisiones)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
+  },
+  {
+    "archivo": "ref-robot-chat.jpg",
+    "descripcion": "Robot amable dentro de una burbuja de chat de neón (chatbots, WhatsApp, atención automática, IA)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
+  },
+  {
+    "archivo": "ref-web-movil.jpg",
+    "descripcion": "Sitio web en navegador de vidrio y su versión móvil (desarrollo web, landing pages, sitio responsive, presencia digital)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
+  },
+  {
+    "archivo": "ref-grafico-alza.jpg",
+    "descripcion": "Gráfico de barras y flecha en alza, magenta a naranja (marketing digital, Meta Ads, resultados, publicidad, captación de clientes)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
+  },
+  {
+    "archivo": "ref-servidores-nube.jpg",
+    "descripcion": "Rack de servidores de vidrio con una nube encima (infraestructura TI, servidores Linux, cloud, AWS, respaldos)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
+  },
+  {
+    "archivo": "ref-moleculas-marca.jpg",
+    "descripcion": "Moléculas de vidrio magenta, violeta y naranja como el logo de KVE (marca, KVE Design Studio, conexión, servicios integrales, cierre)",
+    "orientacion": "vertical",
+    "origen": "canva",
+    "composicion": "abajo"
   }
 ]
