@@ -43,7 +43,7 @@ def main():
         banco = [f for f in banco if f["archivo"] != archivo]
         banco.append({"archivo": archivo, "descripcion": p["descripcion"],
                       "orientacion": p.get("orientacion", "vertical"),
-                      **({"origen": "canva"}), **({k: p[k] for k in ("evitar", "solo_eventos") if k in p})})
+                      **({"origen": "canva"}), **({k: p[k] for k in ("evitar", "solo_eventos", "composicion") if k in p})})
         print(f"OK {archivo}")
     indice.write_text(json.dumps(banco, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     PEDIDOS.unlink()
