@@ -87,61 +87,71 @@
     "archivo": "canva-chatbot-robot.jpg",
     "descripcion": "Ilustración 3D de un robot amable dentro de una burbuja de chat de vidrio, con burbujas y luces magenta (chatbots, atención automática por WhatsApp, IA para atender clientes)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-web-movil.jpg",
     "descripcion": "Ilustración 3D de vidrio y neón de un sitio web en un navegador junto a un teléfono con la versión móvil (desarrollo web, sitios corporativos, landing pages, sitio responsive)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-servidores-nube.jpg",
     "descripcion": "Ilustración 3D de un rack de servidores con una nube encima, luces violeta (infraestructura TI, servidores Linux, cloud y AWS, respaldos, hosting)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-megafono-marketing.jpg",
     "descripcion": "Ilustración 3D de neón de un megáfono con un corazón y un gráfico de barras en alza (marketing digital, redes sociales, Meta Ads, captación de clientes)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-calendario-reservas.jpg",
     "descripcion": "Ilustración 3D de neón de un calendario con reloj y un visto (automatización de reservas y agendamiento, cotizaciones, planificación)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-cerebro-ia.jpg",
     "descripcion": "Ilustración 3D de un cerebro de circuitos violeta (inteligencia artificial, IA aplicada a procesos comerciales, automatización, empleados virtuales)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-codigo-software.jpg",
     "descripcion": "Ventana de código de vidrio y neón con llaves y corchetes (software a medida, desarrollo full stack, integraciones, sistemas)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-correo-arroba.jpg",
     "descripcion": "Sobre de correo abierto de neón con una arroba (correo corporativo, dominio propio, hosting, comunicación con clientes)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-escudo-candado.jpg",
     "descripcion": "Escudo de vidrio con un candado y ondas de luz (seguridad, respaldos, mantención, soporte, continuidad operativa)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "canva-panel-erp.jpg",
     "descripcion": "Panel de gestión con gráficos y engranajes conectados (sistemas de gestión, ERP como Odoo o SAP Business One, integraciones, métricas)",
     "orientacion": "vertical",
-    "origen": "canva"
+    "origen": "canva",
+    "evitar": true
   },
   {
     "archivo": "ref-ajedrez-estrategia.jpg",

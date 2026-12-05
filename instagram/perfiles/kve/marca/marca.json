@@ -30,7 +30,7 @@
     "El llamado a la acción invita a cotizar o conversar con KVE Design Studio (WhatsApp, teléfono o sitio web). Nunca 'sigue la cuenta'."
   ],
   "voz": "voz en off cercana y segura, de alguien que trabaja en tecnología en Chile. Frases cortas (8 a 15 palabras), una idea por frase, trato de tú, conectores naturales ('ojo', 'lo primero es', 'y algo clave'). Sin garabatos ni modismos fuertes.",
-  "nota_fotos": "Los fondos son ilustraciones 3D de vidrio y neón diseñadas en Canva (robot de chat, sitio web y móvil, servidores y nube, megáfono de marketing, calendario de reservas, cerebro de IA, código, correo, escudo, panel de gestión), sin texto: elige la que calce con la idea de cada lámina.",
+  "nota_fotos": "Los fondos son ilustraciones 3D de vidrio y neón diseñadas en Canva, sin texto, con la ilustración abajo a la derecha (rey de ajedrez, robot de chat, sitio web y móvil, gráfico en alza, servidores y nube, moléculas de la marca): elige la que calce con la idea de cada escena.",
   "ideas_historias": [
     "señal concreta de que un negocio necesita automatizar algo (por ejemplo responder lo mismo por WhatsApp todo el día)",
     "dato práctico sobre sitios web, dominios, correos corporativos o redes sociales que un emprendedor suele pasar por alto",
@@ -70,8 +70,8 @@
   ],
   "historias_video": true,
   "degradado_continuo": true,
-  "estilo_video": "premium",
-  "estilo_musica": "deep_house",
+  "estilo_video": "neon",
+  "estilo_musica": "premium",
   "cta_abierto": false,
   "pronunciacion": {
     "KVE": "ka ve e"

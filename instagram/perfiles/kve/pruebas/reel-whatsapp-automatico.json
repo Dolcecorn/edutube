@@ -4,31 +4,31 @@
     {
       "titulo": "¿Respondes lo mismo por WhatsApp todo el día?",
       "texto": "Precios, horarios, dirección, disponibilidad. Las mismas preguntas, una y otra vez.",
-      "foto": "canva-chatbot-robot.jpg",
+      "foto": "ref-robot-chat.jpg",
       "locucion": ""
     },
     {
       "titulo": "Haz la lista de tus 10 preguntas frecuentes",
       "texto": "Revisa tus chats de la última semana: casi siempre se repiten las mismas consultas.",
-      "foto": "canva-cerebro-ia.jpg",
+      "foto": "ref-ajedrez-estrategia.jpg",
       "locucion": ""
     },
     {
       "titulo": "Un chatbot responde al instante, a cualquier hora",
       "texto": "Contesta lo frecuente, toma nombre y necesidad del cliente, y no deja consultas sin respuesta fuera de horario.",
-      "foto": "canva-web-movil.jpg",
+      "foto": "ref-web-movil.jpg",
       "locucion": ""
     },
     {
       "titulo": "Lo complejo sigue pasando a una persona",
       "texto": "Cuando la consulta lo requiere, el chat deriva a tu equipo con los datos ya ordenados.",
-      "foto": "canva-calendario-reservas.jpg",
+      "foto": "ref-servidores-nube.jpg",
       "locucion": ""
     },
     {
       "titulo": "Automatiza tu WhatsApp con KVE Design Studio",
-      "texto": "Cotiza tu chatbot: +56 9 4231 5662 · kvedesignstudio.cl",
-      "foto": "canva-megafono-marketing.jpg",
+      "texto": "Cotiza tu chatbot con nosotros.",
+      "foto": "ref-moleculas-marca.jpg",
       "locucion": ""
     }
   ],
