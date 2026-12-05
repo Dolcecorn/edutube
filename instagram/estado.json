@@ -1017,39 +1017,22 @@
       ]
     },
     {
-      "fecha": "2026-12-06 18:30",
-      "tipo": "reel",
-      "tema": "Peregrinación a Lo Vásquez: señales de agotamiento",
-      "foto": "dron-equipo-toldo-evento.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "clinica-dia-angulo-bajo.jpg",
-        "equipo-toldo-dos-ambulancias.jpg",
-        "noche-costanera-vertical.jpg"
-      ],
-      "clips": [
-        "dron-equipo-toldo-evento.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-06 11:30",
       "tipo": "historia",
-      "tema": "Peregrinación a Lo Vásquez: planifica la cobertura de tu grupo",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
+      "tema": "Peregrinación a Lo Vásquez: celular cargado y ubicación compartida",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
       "fecha": "2026-12-06 15:30",
       "tipo": "historia",
-      "tema": "Peregrinación al Santuario de Lo Vásquez",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslados a controles de cardiología",
+      "foto": "noche-vespucio-vertical.jpg"
     },
     {
       "fecha": "2026-12-06 20:30",
       "tipo": "historia",
-      "tema": "Peregrinación al Santuario de Lo Vásquez: retorno planificado para personas con movilidad reducida",
-      "foto": "interior-ambulancia-camilla.jpg"
+      "tema": "Traslados de personas con demencia a sus controles",
+      "foto": "noche-frente-balizas-vertical.jpg"
     }
   ]
 }
