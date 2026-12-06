@@ -1023,6 +1023,22 @@
       "tipo": "historia",
       "tema": "Traslados programados en el feriado del 8 de diciembre",
       "foto": "noche-vespucio-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-07 18:30",
+      "tipo": "reel",
+      "tema": "Así funciona un traslado programado con Ambulancias AHP, paso a paso",
+      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "interior-ambulancia-camilla.jpg",
+        "equipo-toldo-dos-ambulancias.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-autopista-frente.mp4",
+        "noche-ciudad-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }

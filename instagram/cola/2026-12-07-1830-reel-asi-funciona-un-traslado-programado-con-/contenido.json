@@ -1,0 +1,49 @@
+{
+  "tema": "Así funciona un traslado programado con Ambulancias AHP, paso a paso",
+  "laminas": [
+    {
+      "titulo": "¿Nunca has pedido un traslado programado?",
+      "texto": "Te contamos cómo funciona, desde la llamada hasta la llegada.",
+      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
+      "locucion": "Si nunca has pedido un traslado programado, te contamos cómo funciona, desde la llamada hasta la llegada."
+    },
+    {
+      "titulo": "1. Cotizas y coordinamos",
+      "texto": "Nos cuentas origen, destino y cómo se moviliza el paciente. Acordamos día y hora.",
+      "foto": "interior-ambulancia-camilla.jpg",
+      "locucion": "Nos cuentas desde dónde y hacia dónde va, y si se moviliza en camilla o silla de ruedas. Acordamos el día y la hora."
+    },
+    {
+      "titulo": "2. Llegamos con el equipo",
+      "texto": "Conductor y TENS, con oxígeno, camilla y silla de ruedas a bordo.",
+      "foto": "noche-autopista-frente.mp4+noche-clinica-las-condes-dron.mp4",
+      "locucion": "Llegamos con conductor y TENS, y con oxígeno, camilla y silla de ruedas a bordo."
+    },
+    {
+      "titulo": "3. Viaja acompañado",
+      "texto": "Un familiar puede ir con él. Si es ida y vuelta, lo esperamos.",
+      "foto": "equipo-toldo-dos-ambulancias.jpg",
+      "locucion": "Un familiar puede viajar con el paciente, y si el traslado es de ida y vuelta, lo esperamos."
+    },
+    {
+      "titulo": "4. Pagas como prefieras",
+      "texto": "Efectivo o transferencia, con boleta o factura para tu reembolso. +56 9 8748 2705 · www.ambulanciasahp.cl",
+      "foto": "clinica-atardecer-balizas.jpg",
+      "locucion": "Pagas en efectivo o transferencia, con boleta o factura para tu reembolso. Somos de San Antonio, en la Quinta Región, y también trabajamos en la Región Metropolitana. Cotiza con Ambulancias AHP."
+    }
+  ],
+  "descripcion": "¿Nunca has pedido un traslado programado? Así funciona con Ambulancias AHP:\n\n1. Cotizas y coordinamos: origen, destino, si va en camilla o silla de ruedas, día y hora.\n2. Llegamos con conductor y TENS, con oxígeno, camilla y silla de ruedas a bordo.\n3. Un familiar puede viajar con el paciente; si es ida y vuelta, lo esperamos.\n4. Pagas en efectivo o transferencia, con boleta o factura para tu reembolso.\n\nSomos de la provincia de San Antonio, Litoral Central, Quinta Región, y también trabajamos en la Región Metropolitana.\n\nCotiza al +56 9 8748 2705 o en www.ambulanciasahp.cl.",
+  "hashtags": [
+    "#TrasladoProgramado",
+    "#TrasladoDePacientes",
+    "#AdultosMayores",
+    "#Cuidadores",
+    "#AmbulanciasAHP",
+    "#SanAntonio",
+    "#LitoralCentral",
+    "#QuintaRegion",
+    "#Valparaiso",
+    "#RegionMetropolitana",
+    "#Santiago"
+  ]
+}
