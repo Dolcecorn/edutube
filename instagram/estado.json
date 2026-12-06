@@ -2,50 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-11 15:30",
-      "tipo": "historia",
-      "tema": "Diabetes: revisar los pies a diario",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-11 20:30",
-      "tipo": "historia",
-      "tema": "Señales de alerta cardiovascular",
-      "foto": "evento-downhill-ninos-3.jpg"
-    },
-    {
-      "fecha": "2026-11-11 18:30",
-      "tipo": "reel",
-      "tema": "Somnolencia al volante: señales para detenerse a tiempo",
-      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
-      "fotos": [
-        "noche-urgencias-centro-medico-vertical.jpg",
-        "noche-frente-balizas-vertical.jpg",
-        "clinica-dia-angulo-bajo.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ]
-    },
-    {
-      "fecha": "2026-11-10 18:30",
-      "tipo": "reel",
-      "tema": "Cobertura de eventos: respaldo sanitario ante calor y descompensaciones",
-      "foto": "dron-equipo-toldo-evento.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "equipo-toldo-ruta-vertical.jpg",
-        "punto-atencion-ruta-vertical.jpg",
-        "noche-hospital-puerta-abierta-vertical.jpg"
-      ],
-      "clips": [
-        "dron-equipo-toldo-evento.mp4",
-        "noche-autopista-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ]
-    },
-    {
       "fecha": "2026-11-12 09:00",
       "tipo": "carrusel",
       "tema": "Guía práctica: qué encontrarás en una ambulancia equipada",
@@ -1049,6 +1005,41 @@
         "noche-autopista-trasera.mp4",
         "noche-ciudad-frente.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-07 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: reconocer el agotamiento",
+      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "equipo-toldo-cerros-vertical.jpg",
+        "evento-ciclistas-vertical.jpg",
+        "clinica-dia-vertical.jpg"
+      ],
+      "clips": [
+        "noche-ciudad-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4",
+        "noche-autopista-frente.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-07 11:30",
+      "tipo": "historia",
+      "tema": "Peregrinación a Lo Vásquez: identificación y contacto",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-07 15:30",
+      "tipo": "historia",
+      "tema": "Traslado programado después de la peregrinación",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-07 20:30",
+      "tipo": "historia",
+      "tema": "Traslado programado para el feriado",
+      "foto": "clinica-dia-vertical.jpg"
     }
   ]
 }
