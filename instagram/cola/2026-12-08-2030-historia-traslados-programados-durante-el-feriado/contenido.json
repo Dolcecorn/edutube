@@ -1,8 +1,8 @@
 {
-  "tema": "Traslados programados durante el feriado",
+  "tema": "Traslados a peritajes y juntas médicas",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Viajas este feriado con un paciente?",
-  "texto": "Ambulancias AHP realiza traslados no críticos a otras regiones, coordinados según disponibilidad. Viaja con conductor y TENS, en camilla o silla de ruedas.",
+  "gancho": "¿Peritaje médico y no puede ir sentado?",
+  "texto": "Lo llevamos a su citación en camilla o silla de ruedas, con TENS a bordo, de ida y vuelta.",
   "llamado": "Cotiza tu traslado",
-  "foto": "equipo-toldo-cerros-vertical.jpg"
+  "foto": "noche-clinica-las-condes-vertical.jpg"
 }
