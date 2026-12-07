@@ -1001,39 +1001,22 @@
       ]
     },
     {
-      "fecha": "2026-12-08 18:30",
-      "tipo": "reel",
-      "tema": "Peregrinación a Lo Vásquez: reconoce el agotamiento",
-      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "evento-ciclistas-vertical.jpg",
-        "equipo-toldo-cerros-vertical.jpg",
-        "clinica-dia-angulo-bajo.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "noche-autopista-trasera.mp4",
-        "dron-equipo-toldo-evento.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-08 11:30",
       "tipo": "historia",
-      "tema": "Feriado de la Inmaculada Concepción",
-      "foto": "clinica-dia-vertical.jpg"
+      "tema": "Saludo por la Inmaculada Concepción",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
       "fecha": "2026-12-08 15:30",
       "tipo": "historia",
-      "tema": "Regreso después de Lo Vásquez",
-      "foto": "interior-ambulancia-camilla.jpg"
+      "tema": "Traslados a controles de oftalmología",
+      "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-08 20:30",
       "tipo": "historia",
-      "tema": "Traslados programados durante el feriado",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
+      "tema": "Traslados a peritajes y juntas médicas",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
     }
   ]
 }
