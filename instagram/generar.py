@@ -537,6 +537,15 @@ def crear(m, estado, tipo, dia, hora, salida, pub=None):
     return carpeta, c
 
 
+def dia_de_feed(m, dia):
+    """True si ese día corresponde publicar en el feed según marca.json (dias_feed + feriados). Sin dias_feed: todos."""
+    dias = m.get("dias_feed")
+    if not dias:
+        return True
+    d = dt.date.fromisoformat(dia)
+    return calendario.DIAS[d.weekday()] in dias or dia in m.get("feriados", [])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--salida", default=str(RAIZ / "cola"), help="carpeta donde dejar las publicaciones")
@@ -557,6 +566,11 @@ def main():
         plan = [(h, "historia") for h in (horarios if args.horarios else hist)]
     else:  # publicaciones del feed (alternando tipo) y, si no se pidieron horas específicas, las historias
         plan = [(h, None) for h in horarios] + ([] if args.horarios else [(h, "historia") for h in hist])
+
+    # días de feed (Eleva 2026-12-07): solo lunes, miércoles, viernes y feriados; las historias siguen a diario
+    if not args.horarios and not dia_de_feed(m, dia):
+        print(f"{dia} no es día de publicación en el feed: solo se generan historias.")
+        plan = [(h, t) for h, t in plan if t == "historia"]
 
     # no duplicar: si la cola ya tiene algo para ese día y hora, se salta (REEMPLAZAR=1 para forzar)
     salida = Path(args.salida)
