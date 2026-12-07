@@ -1017,6 +1017,22 @@
       "tipo": "historia",
       "tema": "Traslados a peritajes y juntas médicas",
       "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-08 18:30",
+      "tipo": "reel",
+      "tema": "Navidad en familia: traslado de un familiar postrado para pasar las fiestas juntos",
+      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "interior-ambulancia-camilla.jpg",
+        "equipo-toldo-dos-ambulancias.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-frente.mp4",
+        "noche-autopista-trasera.mp4"
+      ]
     }
   ]
 }
