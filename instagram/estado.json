@@ -2,46 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-12 09:00",
-      "tipo": "carrusel",
-      "tema": "Guía práctica: qué encontrarás en una ambulancia equipada",
-      "foto": "clinica-dia-angulo-bajo.jpg",
-      "fotos": [
-        "interior-ambulancia-camilla.jpg",
-        "clinica-dia-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ]
-    },
-    {
-      "fecha": "2026-11-12 18:30",
-      "tipo": "reel",
-      "tema": "Detrás de un traslado: roles y equipamiento del equipo de ambulancia",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "equipo-toldo-cerros-vertical.jpg",
-        "noche-costanera-vertical.jpg",
-        "equipo-toldo-dos-ambulancias.jpg"
-      ],
-      "clips": [
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-12 11:30",
-      "tipo": "historia",
-      "tema": "Detrás de escena: punto de atención en eventos",
-      "foto": "punto-atencion-ruta-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-12 15:30",
-      "tipo": "historia",
-      "tema": "El saturómetro durante un traslado",
-      "foto": "evento-ciclistas-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-12 20:30",
       "tipo": "historia",
       "tema": "Detrás de escena: el DEA en la ambulancia",
@@ -1039,6 +999,41 @@
         "noche-ciudad-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-08 18:30",
+      "tipo": "reel",
+      "tema": "Peregrinación a Lo Vásquez: reconoce el agotamiento",
+      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "evento-ciclistas-vertical.jpg",
+        "equipo-toldo-cerros-vertical.jpg",
+        "clinica-dia-angulo-bajo.jpg"
+      ],
+      "clips": [
+        "noche-autopista-frente.mp4",
+        "noche-autopista-trasera.mp4",
+        "dron-equipo-toldo-evento.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-08 11:30",
+      "tipo": "historia",
+      "tema": "Feriado de la Inmaculada Concepción",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-08 15:30",
+      "tipo": "historia",
+      "tema": "Regreso después de Lo Vásquez",
+      "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-08 20:30",
+      "tipo": "historia",
+      "tema": "Traslados programados durante el feriado",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }
