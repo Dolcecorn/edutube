@@ -1,0 +1,43 @@
+{
+  "tema": "Cinco datos para cotizar tu traslado con Ambulancias AHP",
+  "laminas": [
+    {
+      "titulo": "¿Vas a cotizar un traslado?",
+      "texto": "Ten a mano estos 5 datos y la respuesta es más precisa.",
+      "foto": "noche-autopista-trasera.mp4+noche-clinica-las-condes-dron.mp4",
+      "locucion": "¿Vas a cotizar un traslado? Ten a mano estos cinco datos y la respuesta será más precisa."
+    },
+    {
+      "titulo": "1. Origen y destino",
+      "texto": "Dirección de salida y clínica, hospital o domicilio de llegada.",
+      "foto": "clinica-dia-dos-ambulancias.jpg",
+      "locucion": "Primero, la dirección de salida y el lugar de llegada: clínica, hospital o domicilio."
+    },
+    {
+      "titulo": "2. Día y hora",
+      "texto": "La hora de la citación, y si necesitas ida y vuelta con espera.",
+      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
+      "locucion": "Segundo, el día y la hora de la citación, y si necesitas ida y vuelta con espera."
+    },
+    {
+      "titulo": "3, 4 y 5: cómo viaja",
+      "texto": "Camilla o silla de ruedas, si usa oxígeno y si va un acompañante.",
+      "foto": "interior-ambulancia-camilla.jpg",
+      "locucion": "Y para terminar: si viaja en camilla o en silla de ruedas, si usa oxígeno, y si lo acompaña un familiar."
+    },
+    {
+      "titulo": "Cotiza tu traslado",
+      "texto": "Somos de San Antonio, Quinta Región, y también trabajamos en la Región Metropolitana. +56 9 8748 2705 · www.ambulanciasahp.cl",
+      "foto": "clinica-atardecer-balizas.jpg",
+      "locucion": "Somos de San Antonio, en la Quinta Región, y también trabajamos en la Región Metropolitana. Con esos datos, cotiza tu traslado con Ambulancias AHP."
+    }
+  ],
+  "descripcion": "¿Vas a cotizar un traslado? Ten a mano estos 5 datos:\n\n1. Dirección de salida y lugar de llegada (clínica, hospital o domicilio).\n2. Día y hora de la citación, y si necesitas ida y vuelta con espera.\n3. Si viaja en camilla o en silla de ruedas.\n4. Si usa oxígeno.\n5. Si lo acompaña un familiar.\n\nEn cada traslado van un conductor y un TENS. Pagas en efectivo o transferencia, con boleta o factura.\n\nSomos de la provincia de San Antonio, Litoral Central, Quinta Región, y también trabajamos en la Región Metropolitana.\n\nCotiza al +56 9 8748 2705 o en www.ambulanciasahp.cl.",
+  "hashtags": [
+    "#TrasladoDePacientes",
+    "#AmbulanciaPrivada",
+    "#SanAntonio",
+    "#QuintaRegion",
+    "#RegionMetropolitana"
+  ]
+}

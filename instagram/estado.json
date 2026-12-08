@@ -999,33 +999,16 @@
       ]
     },
     {
-      "fecha": "2026-12-09 18:30",
-      "tipo": "reel",
-      "tema": "Quemaduras por fuegos artificiales: primeros cuidados",
-      "foto": "noche-autopista-trasera.mp4+noche-clinica-las-condes-dron.mp4",
-      "fotos": [
-        "evento-ciclistas-vertical.jpg",
-        "clinica-dia-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-ciudad-frente.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-09 11:30",
       "tipo": "historia",
-      "tema": "Cobertura sanitaria para fiestas y eventos de fin de año",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslados a controles de neurología",
+      "foto": "noche-vespucio-vertical.jpg"
     },
     {
       "fecha": "2026-12-09 15:30",
       "tipo": "historia",
-      "tema": "Señales de alerta tras caminar o celebrar",
-      "foto": "clinica-dia-vertical.jpg"
+      "tema": "Traslados a controles de urología",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     },
     {
       "fecha": "2026-12-09 20:30",
