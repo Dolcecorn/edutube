@@ -2,42 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-12 20:30",
-      "tipo": "historia",
-      "tema": "Detrás de escena: el DEA en la ambulancia",
-      "foto": "interior-ambulancia-camilla.jpg"
-    },
-    {
-      "fecha": "2026-11-13 09:00",
-      "tipo": "post",
-      "tema": "Hipoglicemia y alcohol: una alerta para el fin de semana",
-      "foto": "clinica-dia-dos-ambulancias.jpg",
-      "fotos": []
-    },
-    {
-      "fecha": "2026-11-13 18:30",
-      "tipo": "reel",
-      "tema": "Hipoglicemia y conducción segura durante el fin de semana",
-      "foto": "noche-autopista-frente.mp4+dron-equipo-toldo-evento.mp4",
-      "fotos": [
-        "equipo-toldo-ruta-vertical.jpg",
-        "urgencias-noche-vertical.jpg",
-        "noche-vespucio-vertical.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "dron-equipo-toldo-evento.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-13 11:30",
-      "tipo": "historia",
-      "tema": "Traslados programados para controles de diabetes",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-13 15:30",
       "tipo": "historia",
       "tema": "Día Mundial de la Diabetes: preparación para panoramas de fin de semana",
@@ -1033,6 +997,41 @@
         "noche-autopista-frente.mp4",
         "noche-autopista-trasera.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-09 18:30",
+      "tipo": "reel",
+      "tema": "Quemaduras por fuegos artificiales: primeros cuidados",
+      "foto": "noche-autopista-trasera.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "evento-ciclistas-vertical.jpg",
+        "clinica-dia-vertical.jpg",
+        "clinica-dia-dos-ambulancias-palmeras.jpg"
+      ],
+      "clips": [
+        "noche-autopista-trasera.mp4",
+        "noche-clinica-las-condes-dron.mp4",
+        "noche-ciudad-frente.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-09 11:30",
+      "tipo": "historia",
+      "tema": "Cobertura sanitaria para fiestas y eventos de fin de año",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-09 15:30",
+      "tipo": "historia",
+      "tema": "Señales de alerta tras caminar o celebrar",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-09 20:30",
+      "tipo": "historia",
+      "tema": "Alta médica durante fin de año",
+      "foto": "interior-ambulancia-camilla.jpg"
     }
   ]
 }
