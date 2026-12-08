@@ -1015,6 +1015,22 @@
       "tipo": "historia",
       "tema": "Alta médica durante fin de año",
       "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-09 18:30",
+      "tipo": "reel",
+      "tema": "Cinco datos para cotizar tu traslado con Ambulancias AHP",
+      "foto": "noche-autopista-trasera.mp4+noche-clinica-las-condes-dron.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias.jpg",
+        "interior-ambulancia-camilla.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-autopista-trasera.mp4",
+        "noche-ciudad-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }
