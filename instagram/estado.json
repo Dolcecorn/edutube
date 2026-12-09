@@ -1013,21 +1013,21 @@
     {
       "fecha": "2026-12-10 11:30",
       "tipo": "historia",
-      "tema": "Cobertura sanitaria para eventos de fin de año",
-      "foto": "punto-atencion-ruta-vertical.jpg",
+      "tema": "Traslados a controles de geriatría",
+      "foto": "noche-hospital-puerta-abierta-vertical.jpg",
       "zona": true
     },
     {
       "fecha": "2026-12-10 15:30",
       "tipo": "historia",
-      "tema": "Cómo se realiza un traslado programado",
-      "foto": "clinica-dia-vertical.jpg"
+      "tema": "Traslados a endoscopía o colonoscopía con sedación",
+      "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-10 20:30",
       "tipo": "historia",
-      "tema": "Quién acompaña cada traslado",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados a controles de broncopulmonar con oxígeno",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     }
   ]
 }
