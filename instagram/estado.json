@@ -2,28 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-13 15:30",
-      "tipo": "historia",
-      "tema": "Día Mundial de la Diabetes: preparación para panoramas de fin de semana",
-      "foto": "puerto-crucero-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-13 20:30",
-      "tipo": "historia",
-      "tema": "Diabetes: prepárate antes de salir este fin de semana",
-      "foto": "noche-costanera-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-14 09:00",
-      "tipo": "carrusel",
-      "tema": "Día Mundial de la Diabetes: guía práctica ante una hipoglicemia",
-      "foto": "clinica-dia-dos-ambulancias-palmeras.jpg",
-      "fotos": [
-        "noche-urgencias-centro-medico-vertical.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ]
-    },
-    {
       "fecha": "2026-11-14 18:30",
       "tipo": "reel",
       "tema": "Día Mundial de la Diabetes: hipoglicemia durante la noche",
@@ -1031,6 +1009,25 @@
         "noche-ciudad-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-10 11:30",
+      "tipo": "historia",
+      "tema": "Cobertura sanitaria para eventos de fin de año",
+      "foto": "punto-atencion-ruta-vertical.jpg",
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-10 15:30",
+      "tipo": "historia",
+      "tema": "Cómo se realiza un traslado programado",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-10 20:30",
+      "tipo": "historia",
+      "tema": "Quién acompaña cada traslado",
+      "foto": "evento-ciclistas-vertical.jpg"
     }
   ]
 }
