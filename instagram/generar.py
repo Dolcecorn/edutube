@@ -358,17 +358,27 @@ def elegir_clips(historial, n):
 
 
 def elegir_apertura(historial):
-    """Clip que abre el reel, en rotación FIFO: el que lleva más tiempo sin abrir (primero los que nunca abrieron)."""
-    disponibles = [v["archivo"] for v in diseno.videos()]
-    abiertos = []   # más reciente primero
+    """Clip que abre el reel, en rotación FIFO (Eleva 2026-11-29 y 2026-12-09).
+    Los clips que se ven casi iguales comparten "grupo" en videos.json: primero se elige el grupo que lleva
+    más tiempo sin abrir un reel y, dentro de él, el clip que lleva más tiempo sin abrir (los nuevos primero)."""
+    vids = diseno.videos()
+    if not vids:
+        return None
+    grupo = {v["archivo"]: v.get("grupo", v["archivo"]) for v in vids}
+    abiertos = []   # clips, el más reciente primero
     for h in reversed(historial):
         v = (h.get("foto") or "").split("+")[0]
         if h.get("tipo") == "reel" and v.endswith(".mp4") and v not in abiertos:
             abiertos.append(v)
-    nunca = [v for v in disponibles if v not in abiertos]
-    if nunca:
-        return nunca[0]
-    return max(disponibles, key=abiertos.index) if disponibles else None
+    grupos = {}
+    for v in vids:
+        grupos.setdefault(grupo[v["archivo"]], []).append(v["archivo"])
+    def ultimo_del_grupo(g):  # hace cuánto abrió por última vez algún clip del grupo
+        pos = [abiertos.index(c) for c in grupos[g] if c in abiertos]
+        return min(pos) if pos else len(abiertos) + 1
+    g = max(grupos, key=ultimo_del_grupo)
+    nunca = [c for c in grupos[g] if c not in abiertos]
+    return nunca[0] if nunca else max(grupos[g], key=abiertos.index)
 
 
 def slug(texto):
