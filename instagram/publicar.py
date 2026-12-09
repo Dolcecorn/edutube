@@ -75,9 +75,14 @@ def api(metodo, ruta, **params):
         raise RuntimeError(f"{metodo} {ruta}: {e.code} {e.read().decode(errors='replace')}") from None
 
 
+# Portada del reel en la grilla: el cuadro a los 2 s, cuando ya se lee el título (Eleva 2026-12-09: la grilla
+# mostraba siempre la misma ambulancia sin texto).
+PORTADA_MS = "2000"
+
+
 def subir_video(ruta_video, caption, media_type="REELS"):
     """Video subido directo desde el archivo (subida reanudable), sin necesitar URL publica."""
-    extra = {"caption": caption, "share_to_feed": "true"} if media_type == "REELS" else {}
+    extra = {"caption": caption, "share_to_feed": "true", "thumb_offset": PORTADA_MS} if media_type == "REELS" else {}
     cont = api("POST", f"{USER}/media", media_type=media_type, upload_type="resumable", **extra)
     tam = ruta_video.stat().st_size
     req = urllib.request.Request(cont["uri"], data=ruta_video.read_bytes(), method="POST", headers={
@@ -157,7 +162,7 @@ def publicar(carpeta):
     elif tipo == "reel":  # subida directa y, si falla, por URL pública (con reintentos)
         intentos = [lambda: subir_video(archivos[0], caption),
                     lambda: api("POST", f"{USER}/media", media_type="REELS", video_url=url_publica(archivos[0]),
-                                caption=caption, share_to_feed="true")["id"]] * 2
+                                caption=caption, share_to_feed="true", thumb_offset=PORTADA_MS)["id"]] * 2
         ultimo = None
         for n, intento in enumerate(intentos):
             try:
