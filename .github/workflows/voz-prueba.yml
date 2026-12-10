@@ -65,7 +65,7 @@ jobs:
           TIPO: reel
           CONTENIDO: ${{ inputs.contenido }}
           REEMPLAZAR: "1"
-        run: python3 instagram/generar.py --salida /tmp/out --fecha "${{ inputs.fecha }}" --horarios 18:30
+        run: env -u GITHUB_OUTPUT python3 instagram/generar.py --salida /tmp/out --fecha "${{ inputs.fecha }}" --horarios 18:30
       - name: Guardar muestra
         env:
           NOMBRE: ${{ inputs.nombre }}
