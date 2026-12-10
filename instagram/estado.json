@@ -1011,6 +1011,22 @@
       "tipo": "historia",
       "tema": "Traslados a transfusiones programadas",
       "foto": "noche-vespucio-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-11 18:30",
+      "tipo": "reel",
+      "tema": "Ingreso a una residencia de adultos mayores: cómo planificar el traslado",
+      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias.jpg",
+        "interior-ambulancia-camilla.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-frente.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }
