@@ -1,0 +1,81 @@
+name: Probar voz nueva (AHP)
+
+# Prueba una voz candidata sin tocar la voz vigente: separa la voz de la música (Demucs), la usa como
+# referencia SOLO dentro de esta ejecución y renderiza un reel de muestra en instagram/pruebas/voz/<nombre>.mp4.
+on:
+  workflow_dispatch:
+    inputs:
+      fuente:
+        description: "Audio con la voz candidata (ruta en el repo)"
+        type: string
+        required: true
+      nombre:
+        description: "Nombre de la prueba (archivo de salida)"
+        type: string
+        required: true
+      contenido:
+        description: "contenido.json del reel de muestra"
+        type: string
+        required: true
+      fecha:
+        description: "Fecha del reel de muestra (AAAA-MM-DD)"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voz-prueba
+  cancel-in-progress: false
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q -r instagram/requirements.txt
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper demucs soundfile
+      - name: Caché del modelo de voz
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: chatterbox-mtl-v1
+      - name: Preparar referencia (solo en esta ejecución)
+        env:
+          FUENTE: ${{ inputs.fuente }}
+        run: |
+          python3 -m demucs --two-stems=vocals -n htdemucs -o /tmp/sep "$FUENTE"
+          voz=$(find /tmp/sep -name vocals.wav | head -1)
+          ffmpeg -y -loglevel error -i "$voz" \
+            -af "highpass=f=70,silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-18:TP=-2" \
+            -ac 1 -ar 44100 instagram/marca/voz/referencia.wav
+          ffprobe -v error -show_entries format=duration -of csv=p=0 instagram/marca/voz/referencia.wav
+      - name: Renderizar reel de muestra
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PERFIL: ahp
+          TIPO: reel
+          CONTENIDO: ${{ inputs.contenido }}
+          REEMPLAZAR: "1"
+        run: python3 instagram/generar.py --salida /tmp/out --fecha "${{ inputs.fecha }}" --horarios 18:30
+      - name: Guardar muestra
+        env:
+          NOMBRE: ${{ inputs.nombre }}
+        run: |
+          mkdir -p instagram/pruebas/voz
+          cp /tmp/out/*/video.mp4 "instagram/pruebas/voz/$NOMBRE.mp4"
+          cp instagram/marca/voz/referencia.wav "instagram/pruebas/voz/$NOMBRE-referencia.wav"
+          git checkout -- instagram/marca instagram/estado.json 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add instagram/pruebas/voz
+          git commit -m "Prueba de voz: $NOMBRE"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; sleep 5; done
