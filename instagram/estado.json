@@ -995,23 +995,6 @@
       "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
-      "fecha": "2026-12-11 18:30",
-      "tipo": "reel",
-      "tema": "Cobertura médica para eventos de fin de semana",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "punto-atencion-ruta-vertical.jpg",
-        "evento-downhill-ninos-4.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ],
-      "clips": [
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-autopista-frente.mp4",
-        "dron-equipo-toldo-evento.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-11 11:30",
       "tipo": "historia",
       "tema": "Traslado seguro para el fin de semana",
@@ -1020,14 +1003,14 @@
     {
       "fecha": "2026-12-11 15:30",
       "tipo": "historia",
-      "tema": "Esguince durante el deporte de fin de semana",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslados a controles de diabetes",
+      "foto": "noche-urgencias-centro-medico-vertical.jpg"
     },
     {
       "fecha": "2026-12-11 20:30",
       "tipo": "historia",
-      "tema": "Alcohol y conducción durante el fin de semana",
-      "foto": "noche-costanera-vertical.jpg"
+      "tema": "Traslados a transfusiones programadas",
+      "foto": "noche-vespucio-vertical.jpg"
     }
   ]
 }
