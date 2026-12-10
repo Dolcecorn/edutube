@@ -2,41 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-14 18:30",
-      "tipo": "reel",
-      "tema": "Día Mundial de la Diabetes: hipoglicemia durante la noche",
-      "foto": "noche-ciudad-frente.mp4+noche-clinica-las-condes-dron.mp4",
-      "fotos": [
-        "interior-ambulancia-camilla.jpg",
-        "urgencias-noche-vertical.jpg",
-        "evento-downhill-ninos-1.jpg"
-      ],
-      "clips": [
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-14 11:30",
-      "tipo": "historia",
-      "tema": "Día Mundial de la Diabetes: qué hacer ante una hipoglicemia",
-      "foto": "evento-downhill-ninos-1.jpg"
-    },
-    {
-      "fecha": "2026-11-14 15:30",
-      "tipo": "historia",
-      "tema": "Día Mundial de la Diabetes: hipoglicemia y señales de riesgo",
-      "foto": "evento-downhill-ninos-2.jpg"
-    },
-    {
-      "fecha": "2026-11-14 20:30",
-      "tipo": "historia",
-      "tema": "Día Mundial de la Diabetes: qué no hacer ante una hipoglicemia",
-      "foto": "urgencias-noche-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-15 11:30",
       "tipo": "historia",
       "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: traslado seguro de personas lesionadas",
@@ -1028,6 +993,41 @@
       "tipo": "historia",
       "tema": "Traslados a controles de broncopulmonar con oxígeno",
       "foto": "equipo-toldo-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-11 18:30",
+      "tipo": "reel",
+      "tema": "Cobertura médica para eventos de fin de semana",
+      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-frente.mp4",
+      "fotos": [
+        "punto-atencion-ruta-vertical.jpg",
+        "evento-downhill-ninos-4.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-clinica-las-condes-dron.mp4",
+        "noche-autopista-frente.mp4",
+        "dron-equipo-toldo-evento.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-11 11:30",
+      "tipo": "historia",
+      "tema": "Traslado seguro para el fin de semana",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-11 15:30",
+      "tipo": "historia",
+      "tema": "Esguince durante el deporte de fin de semana",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-11 20:30",
+      "tipo": "historia",
+      "tema": "Alcohol y conducción durante el fin de semana",
+      "foto": "noche-costanera-vertical.jpg"
     }
   ]
 }
