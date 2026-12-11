@@ -1,0 +1,103 @@
+name: Comparar voces (motores y ajustes)
+
+# Genera la misma frase con varias configuraciones (Chatterbox) y con F5-TTS en español, para cada voz candidata,
+# y deja un video de comparación por voz en instagram/pruebas/voz/comparar-<voz>.mp4 con la opción rotulada.
+on:
+  workflow_dispatch:
+    inputs:
+      voces:
+        description: "Nombres de pruebas con referencia ya limpia (instagram/pruebas/voz/<nombre>-referencia.wav)"
+        type: string
+        default: "voz1 voz2"
+      texto:
+        description: "Frase de prueba"
+        type: string
+        default: "¿Tu mamá tiene control en Santiago y no puede ir sentada? La llevamos en camilla, con TENS a bordo, de ida y vuelta. Cotiza tu traslado con Ambulancias A, Hache, Pe."
+
+permissions:
+  contents: write
+
+jobs:
+  chatterbox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: chatterbox-mtl-v1 }
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+      - name: Generar
+        env: { VOCES: "${{ inputs.voces }}", TEXTO: "${{ inputs.texto }}" }
+        run: |
+          for v in $VOCES; do
+            python3 instagram/pruebas/voz/comparar_chatterbox.py "instagram/pruebas/voz/$v-referencia.wav" "$TEXTO" "out/$v" \
+              '{"A":{"exaggeration":0.45,"cfg_weight":0.5,"temperature":0.7},"B":{"exaggeration":0.3,"cfg_weight":0.3,"temperature":0.6},"C":{"exaggeration":0.7,"cfg_weight":0.3,"temperature":0.7},"D":{"exaggeration":0.45,"cfg_weight":0.8,"temperature":0.6}}'
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: chatterbox, path: out }
+
+  f5:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: f5-spanish-v1 }
+      - name: Instalar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.4.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q f5-tts
+      - name: Generar (F5-TTS español)
+        env: { VOCES: "${{ inputs.voces }}", TEXTO: "${{ inputs.texto }}" }
+        run: |
+          ck=$(python3 -c "from huggingface_hub import hf_hub_download as d;print(d('jpgallegoar/F5-Spanish','model_1250000.safetensors'))")
+          vo=$(python3 -c "from huggingface_hub import hf_hub_download as d;print(d('jpgallegoar/F5-Spanish','vocab.txt'))")
+          for v in $VOCES; do
+            mkdir -p out/$v
+            # F5 funciona mejor con referencias de hasta ~12 s
+            ffmpeg -y -loglevel error -i "instagram/pruebas/voz/$v-referencia.wav" -t 11.5 -ac 1 -ar 24000 /tmp/ref-$v.wav
+            f5-tts_infer-cli --model F5TTS_Base --ckpt_file "$ck" --vocab_file "$vo" \
+              --ref_audio /tmp/ref-$v.wav --ref_text "" --gen_text "$TEXTO" -o out/$v -w E.wav --device cpu
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: f5, path: out }
+
+  armar:
+    needs: [chatterbox, f5]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: arts }
+      - name: Video de comparación
+        env: { VOCES: "${{ inputs.voces }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          F=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf
+          for v in $VOCES; do
+            : > lista.txt; n=0
+            for op in A B C D E; do
+              w=$(ls arts/*/$v/$op.wav 2>/dev/null | head -1); [ -z "$w" ] && continue
+              ffmpeg -y -loglevel error -f lavfi -i color=c=0xB30505:s=720x1280:r=25 -i "$w" -f lavfi -t 1 -i anullsrc=r=44100:cl=mono \
+                -filter_complex "[1:a]aresample=44100,aformat=channel_layouts=mono,apad=pad_dur=1[a];[0:v]drawtext=fontfile=$F:text='$v  -  opcion $op':fontsize=64:fontcolor=white:x=(w-tw)/2:y=(h-th)/2[v]" \
+                -map "[v]" -map "[a]" -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac /tmp/$v-$op.mp4
+              echo "file '/tmp/$v-$op.mp4'" >> lista.txt; n=$((n+1))
+            done
+            [ $n -gt 0 ] && ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -c copy "instagram/pruebas/voz/comparar-$v.mp4"
+          done
+          ls -la instagram/pruebas/voz
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add instagram/pruebas/voz
+          git commit -m "Comparación de voces" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && break; sleep 5; done
