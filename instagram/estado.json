@@ -2,24 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-15 11:30",
-      "tipo": "historia",
-      "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: traslado seguro de personas lesionadas",
-      "foto": "noche-hospital-puerta-abierta-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-15 15:30",
-      "tipo": "historia",
-      "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: prevención antes de salir",
-      "foto": "noche-frente-balizas-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-15 20:30",
-      "tipo": "historia",
-      "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: cobertura médica para eventos deportivos",
-      "foto": "noche-urgencias-centro-medico-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-16 11:30",
       "tipo": "historia",
       "tema": "Primeros auxilios ante un atragantamiento",
@@ -1027,6 +1009,25 @@
         "noche-autopista-frente.mp4",
         "noche-clinica-las-condes-dron.mp4"
       ]
+    },
+    {
+      "fecha": "2026-12-12 11:30",
+      "tipo": "historia",
+      "tema": "Cobertura sanitaria para eventos de fin de año",
+      "foto": "punto-atencion-ruta-vertical.jpg",
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-12 15:30",
+      "tipo": "historia",
+      "tema": "Arriendo de ambulancia para eventos deportivos",
+      "foto": "evento-downhill-ninos-2.jpg"
+    },
+    {
+      "fecha": "2026-12-12 20:30",
+      "tipo": "historia",
+      "tema": "Accesos para cobertura sanitaria de eventos",
+      "foto": "evento-ciclistas-vertical.jpg"
     }
   ]
 }
