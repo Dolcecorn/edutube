@@ -1013,8 +1013,8 @@
     {
       "fecha": "2026-12-12 11:30",
       "tipo": "historia",
-      "tema": "Cobertura sanitaria para eventos de fin de año",
-      "foto": "punto-atencion-ruta-vertical.jpg",
+      "tema": "Traslados a controles de reumatología",
+      "foto": "noche-clinica-las-condes-vertical.jpg",
       "zona": true
     },
     {
@@ -1026,8 +1026,8 @@
     {
       "fecha": "2026-12-12 20:30",
       "tipo": "historia",
-      "tema": "Accesos para cobertura sanitaria de eventos",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados de niños con movilidad reducida a sus terapias",
+      "foto": "interior-ambulancia-camilla.jpg"
     }
   ]
 }

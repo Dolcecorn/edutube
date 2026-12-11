@@ -1,8 +1,8 @@
 {
-  "tema": "Accesos para cobertura sanitaria de eventos",
-  "etiqueta": "DATO ÚTIL",
-  "gancho": "¿Tu evento tiene acceso para ambulancia?",
-  "texto": "Al cotizar una cobertura sanitaria, informa ubicación, horarios y accesos del evento. Ese detalle permite planificar el servicio según la actividad.",
-  "llamado": "Cotiza cobertura para tu evento",
-  "foto": "evento-ciclistas-vertical.jpg"
+  "tema": "Traslados de niños con movilidad reducida a sus terapias",
+  "etiqueta": "SERVICIO",
+  "gancho": "¿Su hijo tiene terapia y no puede ir en auto?",
+  "texto": "Lo llevamos en silla de ruedas o camilla, con TENS a bordo, y un adulto de la familia viaja con él.",
+  "llamado": "Agenda tu traslado",
+  "foto": "interior-ambulancia-camilla.jpg"
 }

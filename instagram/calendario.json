@@ -2,17 +2,17 @@
   "descripcion": "Calendario de contenidos de Ambulancias AHP (Región de Valparaíso, Chile). generar.py lo lee para decidir el tema de cada día. Prioridad: 1) fecha especial del día, 2) fecha próxima (anticipar), 3) tema del mes + foco del día de la semana. Las fechas marcadas 'confirmar' deben revisarse cuando se publique el decreto o la fecha oficial.",
   "region": "Base en la provincia de San Antonio (Litoral Central), Región de Valparaíso; trabajamos en la Región de Valparaíso y la Región Metropolitana; también se coordinan servicios hacia otras regiones a pedido",
   "foco_semanal": {
-    "lunes": "Primeros auxilios: un paso a paso claro para empezar la semana aprendiendo algo útil",
-    "martes": "Servicios de Ambulancias AHP: traslados programados y cobertura de eventos, con un beneficio concreto",
-    "miercoles": "Prevención y salud: hábitos, señales de alerta y cuándo consultar",
+    "lunes": "Traslados programados a controles, exámenes o tratamientos de una especialidad médica concreta (distinta a las de los últimos días), con el beneficio para el paciente y su familia",
+    "martes": "Un servicio concreto de Ambulancias AHP (traslado a domicilio, alta, viaje a Santiago o regiones con espera, ingreso a residencia, traslado entre clínicas), con su beneficio",
+    "miercoles": "Cómo planificar un traslado: qué datos tener al cotizar, qué llevar, cómo preparar al paciente, pago con boleta o factura y reembolso",
     "jueves": "Detrás de escena: cómo trabaja un equipo de ambulancia, equipamiento y protocolos (sin inventar datos internos)",
-    "viernes": "Fin de semana seguro: carretera, panoramas, deporte, alcohol y conducción",
-    "sabado": "Eventos y comunidad: cobertura sanitaria de eventos, actividades masivas, deporte",
-    "domingo": "Familia y cuidado: niños, adultos mayores y el hogar seguro"
+    "viernes": "Traslados para el fin de semana: regreso a casa, visitas familiares, viajes con un familiar con movilidad reducida",
+    "sabado": "Eventos y comunidad: como MÁXIMO una pieza del día sobre cobertura sanitaria o arriendo de ambulancia para eventos; el resto, traslados programados para familias",
+    "domingo": "Familia y cuidado: adultos mayores, pacientes postrados y cómo trasladarlos con seguridad"
   },
   "meses": {
     "2026-11": {"tema": "Solidaridad y comienzo del calor", "enfoque": "Teletón e inclusión; primeros golpes de calor; prevención de accidentes de tránsito; diabetes"},
-    "2026-12": {"tema": "Peregrinación, fiestas y fin de año seguro", "enfoque": "Lo Vásquez (calor, hidratación, pies, caminar por la ruta), Navidad segura, fuegos artificiales y quemaduras, alcohol y conducción, Año Nuevo en el Mar"},
+    "2026-12": {"tema": "Fiestas y fin de año en familia", "enfoque": "Navidad y Año Nuevo en familia: traslados para reunir a familiares postrados o con movilidad reducida, traslados agendados en feriados, altas antes de las fiestas, viajes a la costa en vacaciones. Solo servicios que Ambulancias AHP presta: nada de urgencias ni primeros auxilios (quemaduras, alcohol y conducción)."},
     "2027-01": {"tema": "Verano seguro", "enfoque": "golpe de calor, ahogamiento y seguridad en playas y piscinas, quemaduras solares, viajes por carretera, picaduras"},
     "2027-02": {"tema": "Verano y grandes eventos", "enfoque": "Festival de Viña y eventos masivos (cobertura sanitaria), hidratación, seguridad en el agua, regreso de vacaciones por carretera"},
     "2027-03": {"tema": "Vuelta a clases y rutina", "enfoque": "botiquín escolar y de oficina, accidentes escolares, Semana Santa en carretera, Día de la Mujer y salud femenina"},
