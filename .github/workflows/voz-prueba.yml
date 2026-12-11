@@ -21,6 +21,10 @@ on:
         description: "Fecha del reel de muestra (AAAA-MM-DD)"
         type: string
         required: true
+      ajustes:
+        description: 'Ajustes de Chatterbox en JSON (ej. {"exaggeration":0.3,"cfg_weight":0.3,"temperature":0.6}); vacío = los de marca.json'
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -58,6 +62,12 @@ jobs:
             -af "highpass=f=70,silenceremove=start_periods=1:start_threshold=-45dB,loudnorm=I=-18:TP=-2" \
             -ac 1 -ar 44100 instagram/marca/voz/referencia.wav
           ffprobe -v error -show_entries format=duration -of csv=p=0 instagram/marca/voz/referencia.wav
+      - name: Aplicar ajustes de voz (solo en esta ejecución)
+        if: inputs.ajustes != ''
+        env:
+          AJUSTES: ${{ inputs.ajustes }}
+        run: |
+          python3 -c "import json,os;p='instagram/marca/marca.json';m=json.load(open(p));m['voz_ajustes']=json.loads(os.environ['AJUSTES']);open(p,'w').write(json.dumps(m,ensure_ascii=False,indent=2))"
       - name: Renderizar reel de muestra
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
