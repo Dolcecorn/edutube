@@ -281,6 +281,9 @@ def reel(escenas, destino, voz=None, musica=None, locuciones=None, especial=None
     """escenas: [(titulo, texto[, foto])]. locuciones: lista paralela de wav (o None) con la voz en off de
     cada escena; la escena dura lo necesario para que se escuche completa. Devuelve la ruta del MP4."""
     m = diseno.marca()
+    if m.get("estilo_video") == "neon":  # estilo de KVE: ver video_neon.py
+        import video_neon
+        return video_neon.reel(escenas, destino, voz=voz, musica=musica, locuciones=locuciones)
     if m.get("estilo_video") == "premium":  # estilo propio (ej. LegalMain): ver video_premium.py
         import video_premium
         return video_premium.reel(escenas, destino, voz=voz, musica=musica, locuciones=locuciones)
@@ -433,7 +436,7 @@ def reel(escenas, destino, voz=None, musica=None, locuciones=None, especial=None
         d.rectangle([0, 0, int(W * t / total), 10], fill=cyan + (255,))
         # pie rojo con teléfono (dentro de la zona segura)
         yb = ZONA_INF + 20
-        txt = "☎ " + m["telefono"] if m.get("telefono") else (m.get("web") or m["usuario"])
+        txt = diseno.icono_tel(diseno._fuente(True, 40)) + m["telefono"] if m.get("telefono") else (m.get("web") or m["usuario"])
         ancho = max(520 if m.get("telefono") else 0, int(d.textlength(txt, font=f_pie)) + 50)
         borde = _hex(m["colores"]["borde_boton"]) + (255,) if m["colores"].get("borde_boton") else None
         d.rounded_rectangle([MARGEN - 20, yb, MARGEN + ancho, yb + 70], radius=35, fill=rojo + (255,),
@@ -491,6 +494,10 @@ def reel(escenas, destino, voz=None, musica=None, locuciones=None, especial=None
 def historia(etiqueta, gancho, texto, llamado, destino, foto=None, duracion=15.0, musica=None, especial=None):
     """Historia en video (9:16): la foto se acerca lentamente y los elementos entran animados;
     lleva la pista de música (marca/musica.mp3 por defecto) con fundido al final."""
+    if diseno.marca().get("estilo_video") == "neon":  # estilo de KVE: ver video_neon.py
+        import video_neon
+        return video_neon.historia(etiqueta, gancho, texto, llamado, destino, foto=foto, duracion=duracion,
+                                   musica=musica)
     fondo, capas = diseno.historia(etiqueta, gancho, texto, llamado, foto=foto, capas=True, especial=especial)
     base = fondo.resize((int(W * 1.10), int(H * 1.10)), Image.LANCZOS)
     # momento de entrada de cada elemento (s) y desplazamiento inicial (dx, dy)
