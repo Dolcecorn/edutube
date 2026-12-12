@@ -1,8 +1,8 @@
 {
-  "tema": "Acompañante en traslados familiares de fin de año",
+  "tema": "Traslados a controles post operatorios",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Tu familiar viajará con un acompañante?",
-  "texto": "En traslados programados, puede viajar un acompañante junto al paciente. Van conductor y TENS, según disponibilidad.",
-  "llamado": "Cotiza tu traslado familiar",
-  "foto": "noche-costanera-vertical.jpg"
+  "gancho": "¿Control post operatorio y aún no puede caminar?",
+  "texto": "Lo llevamos en camilla o silla de ruedas, con TENS a bordo, y lo traemos de vuelta a casa.",
+  "llamado": "Agenda tu traslado",
+  "foto": "noche-frente-balizas-vertical.jpg"
 }
