@@ -1,8 +1,8 @@
 {
-  "tema": "Traslado de ida y vuelta con espera para visitar a la familia",
+  "tema": "Traslados entre clínicas u hospitales",
   "etiqueta": "SERVICIO",
-  "gancho": "Visita familiar, ida y vuelta",
-  "texto": "Cotiza un traslado programado con espera, ideal para adultos mayores o pacientes con movilidad reducida que no pueden volver en auto.",
-  "llamado": "Cotiza tu traslado familiar",
-  "foto": "evento-ciclistas-vertical.jpg"
+  "gancho": "¿Hay que cambiarlo de clínica?",
+  "texto": "Lo trasladamos entre clínicas u hospitales en camilla, con TENS a bordo, el día y la hora que acuerdes.",
+  "llamado": "Cotiza tu traslado",
+  "foto": "noche-hospital-puerta-abierta-vertical.jpg"
 }

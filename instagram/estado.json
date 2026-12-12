@@ -1020,14 +1020,14 @@
     {
       "fecha": "2026-12-13 15:30",
       "tipo": "historia",
-      "tema": "Traslado de ida y vuelta con espera para visitar a la familia",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados entre clínicas u hospitales",
+      "foto": "noche-hospital-puerta-abierta-vertical.jpg"
     },
     {
       "fecha": "2026-12-13 20:30",
       "tipo": "historia",
-      "tema": "Acompañante en traslados familiares de fin de año",
-      "foto": "noche-costanera-vertical.jpg"
+      "tema": "Traslados a controles post operatorios",
+      "foto": "noche-frente-balizas-vertical.jpg"
     }
   ]
 }
