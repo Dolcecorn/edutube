@@ -2,56 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-15 09:00",
-      "tipo": "post",
-      "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: traslado al alta y a controles tras un accidente",
-      "foto": "interior-ambulancia-camilla.jpg",
-      "fotos": []
-    },
-    {
-      "fecha": "2026-11-15 18:30",
-      "tipo": "reel",
-      "tema": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tránsito: traslados durante la recuperación",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "interior-ambulancia-camilla.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg",
-        "clinica-atardecer-balizas.jpg",
-        "noche-hospital-puerta-abierta-vertical.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ]
-    },
-    {
-      "fecha": "2026-11-16 09:00",
-      "tipo": "carrusel",
-      "tema": "Primeros auxilios: qué hacer ante una hemorragia nasal",
-      "foto": "evento-downhill-ninos-4.jpg",
-      "fotos": [
-        "interior-ambulancia-camilla.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ]
-    },
-    {
-      "fecha": "2026-11-16 18:30",
-      "tipo": "reel",
-      "tema": "Primeros auxilios: qué hacer ante una quemadura leve",
-      "foto": "noche-clinica-las-condes-dron.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "clinica-dia-vertical.jpg",
-        "equipo-toldo-ruta-vertical.jpg",
-        "noche-costanera-vertical.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ]
-    },
-    {
       "fecha": "2026-11-17 09:00",
       "tipo": "post",
       "tema": "Traslados programados para personas con movilidad reducida",
@@ -1028,6 +978,41 @@
       "tipo": "historia",
       "tema": "Traslados a controles post operatorios",
       "foto": "noche-frente-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-14 18:30",
+      "tipo": "reel",
+      "tema": "Traslados programados a tratamientos de oncología durante diciembre",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-ciudad-frente.mp4",
+      "fotos": [
+        "evento-ciclistas-vertical.jpg",
+        "noche-costanera-vertical.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-ciudad-frente.mp4",
+        "noche-autopista-trasera.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-14 11:30",
+      "tipo": "historia",
+      "tema": "Traslados programados a controles de nefrología antes de Navidad",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-14 15:30",
+      "tipo": "historia",
+      "tema": "Traslados programados a controles de dermatología antes de Navidad",
+      "foto": "evento-ciclistas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-14 20:30",
+      "tipo": "historia",
+      "tema": "Traslados programados a cardiología antes de Navidad",
+      "foto": "noche-costanera-vertical.jpg"
     }
   ]
 }
