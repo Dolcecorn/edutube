@@ -71,6 +71,8 @@ def texto_para_prompt(dia, hora, tipo, cal=None):
     if p["mes"]:
         lineas.append(f"Tema del mes: {p['mes'].get('tema', '')} ({p['mes'].get('enfoque', '')}).")
     if p["foco"] and not puntuales:
-        lineas.append(f"Foco del día de la semana: {p['foco']}.")
+        lineas.append(f"Foco del día de la semana: {p['foco']}. Úsalo como inspiración, no como plantilla: "
+                      "las piezas de un mismo día deben tratar servicios y ángulos DISTINTOS entre sí "
+                      "(no repetir la misma estructura, por ejemplo cuatro especialidades médicas seguidas).")
     lineas.append("Elige el tema concreto dentro de esta planificación, sin repetir temas recientes.")
     return "\n".join(lineas)
