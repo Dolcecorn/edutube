@@ -2,37 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-17 09:00",
-      "tipo": "post",
-      "tema": "Traslados programados para personas con movilidad reducida",
-      "foto": "equipo-toldo-dos-ambulancias.jpg",
-      "fotos": [],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-17 18:30",
-      "tipo": "reel",
-      "tema": "Traslado a Santiago con ida, vuelta y espera",
-      "foto": "dron-equipo-toldo-evento.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "evento-downhill-ninos-3.jpg",
-        "noche-hospital-puerta-abierta-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "dron-equipo-toldo-evento.mp4",
-        "noche-autopista-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-17 11:30",
-      "tipo": "historia",
-      "tema": "Traslados programados a otras regiones",
-      "foto": "puerto-crucero-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-17 15:30",
       "tipo": "historia",
       "tema": "Traslados programados para diálisis",
@@ -1013,6 +982,25 @@
       "tipo": "historia",
       "tema": "Equipamiento a bordo en cada traslado",
       "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-15 11:30",
+      "tipo": "historia",
+      "tema": "Traslado ida y vuelta con espera para una atención agendada",
+      "foto": "noche-costanera-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-15 15:30",
+      "tipo": "historia",
+      "tema": "Traslado de paciente a domicilio después de un procedimiento",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-15 20:30",
+      "tipo": "historia",
+      "tema": "Traslado a controles antes de Navidad",
+      "foto": "evento-ciclistas-vertical.jpg",
+      "zona": true
     }
   ]
 }
