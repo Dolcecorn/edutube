@@ -1,8 +1,8 @@
 {
-  "tema": "Traslado de paciente a domicilio después de un procedimiento",
-  "etiqueta": "SERVICIO",
-  "gancho": "¿Sale de un procedimiento y no puede ir en auto?",
-  "texto": "Ambulancias AHP realiza traslados programados desde clínicas a domicilios, con conductor y TENS. Agenda el regreso de tu familiar para estas fiestas.",
-  "llamado": "Cotiza tu traslado",
-  "foto": "noche-clinica-las-condes-vertical.jpg"
+  "tema": "Traslados todos los días, a cualquier hora",
+  "etiqueta": "DATO ÚTIL",
+  "gancho": "¿Necesitas un traslado de noche o en feriado?",
+  "texto": "Atendemos todos los días, las 24 horas. Agenda con anticipación y coordinamos tu traslado programado.",
+  "llamado": "Agenda tu traslado",
+  "foto": "noche-frente-balizas-vertical.jpg"
 }
