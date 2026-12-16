@@ -1,8 +1,8 @@
 {
-  "tema": "Viajes programados a otras regiones por Navidad",
+  "tema": "Traslados a diálisis en días de fiestas",
   "etiqueta": "TRASLADO PROGRAMADO",
-  "gancho": "¿Navidad fuera de la región?",
-  "texto": "Ambulancias AHP realiza traslados de pacientes no críticos a otras regiones, a pedido y según disponibilidad. Coordina el viaje con anticipación.",
-  "llamado": "Cotiza tu traslado",
-  "foto": "evento-ciclistas-vertical.jpg"
+  "gancho": "¿Diálisis el 24 o el 31 de diciembre?",
+  "texto": "Si una sesión cae en las fiestas, agenda con anticipación el traslado de ida y vuelta según el horario de tu sesión.",
+  "llamado": "Agenda tu traslado",
+  "foto": "clinica-dia-vertical.jpg"
 }
