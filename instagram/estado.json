@@ -2,34 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-18 15:30",
-      "tipo": "historia",
-      "tema": "Traslados programados a sesiones de kinesiología",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-18 20:30",
-      "tipo": "historia",
-      "tema": "Medicamentos y calor: prevención durante días calurosos",
-      "foto": "punto-atencion-ruta-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-18 18:30",
-      "tipo": "reel",
-      "tema": "Traslado programado a exámenes con ayuno",
-      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "punto-atencion-ruta-vertical.jpg",
-        "noche-clinica-las-condes-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ]
-    },
-    {
       "fecha": "2026-11-19 09:00",
       "tipo": "post",
       "tema": "Detrás de escena: equipo y equipamiento en un traslado programado",
@@ -1007,6 +979,25 @@
       "tipo": "historia",
       "tema": "Datos del domicilio para un traslado navideño",
       "foto": "noche-hospital-puerta-abierta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-17 11:30",
+      "tipo": "historia",
+      "tema": "Viajes programados a otras regiones por Navidad",
+      "foto": "evento-ciclistas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-17 15:30",
+      "tipo": "historia",
+      "tema": "Acompañante en traslados programados antes de Navidad",
+      "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-17 20:30",
+      "tipo": "historia",
+      "tema": "Planifica traslados para Navidad",
+      "foto": "noche-clinica-las-condes-vertical.jpg",
+      "zona": true
     }
   ]
 }
