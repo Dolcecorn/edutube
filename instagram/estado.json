@@ -993,20 +993,20 @@
     {
       "fecha": "2026-12-18 11:30",
       "tipo": "historia",
-      "tema": "Traslados programados para Navidad",
-      "foto": "noche-costanera-vertical.jpg"
+      "tema": "Traslados a toma de muestras y exámenes",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     },
     {
       "fecha": "2026-12-18 15:30",
       "tipo": "historia",
-      "tema": "Acompañante en traslados familiares",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Traslados a clínicas de Valparaíso y Viña del Mar",
+      "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-18 20:30",
       "tipo": "historia",
       "tema": "Traslado desde hospital o clínica al domicilio antes de Navidad",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
+      "foto": "noche-hospital-puerta-abierta-vertical.jpg"
     }
   ]
 }
