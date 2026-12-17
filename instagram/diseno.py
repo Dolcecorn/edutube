@@ -116,6 +116,18 @@ def _fuente(negrita, tam):
     return ImageFont.load_default(tam)
 
 
+def icono_tel(fuente):
+    """"☎ " si la fuente tiene ese símbolo; si no (ej. Montserrat), vacío para no dibujar un cuadro vacío."""
+    def dibujo(ch):
+        im = Image.new("L", (200, 200), 0)
+        ImageDraw.Draw(im).text((20, 20), ch, font=fuente, fill=255)
+        return im.tobytes()
+    try:   # "\uFFFF" nunca existe: se dibuja como el glifo de "carácter faltante"
+        return "" if dibujo("\u260E") == dibujo("\uFFFF") else "\u260E "
+    except Exception:
+        return "\u260E "
+
+
 def _envolver(draw, texto, fuente, ancho):
     lineas = []
     for parrafo in texto.split("\n"):
@@ -368,7 +380,7 @@ def historia(etiqueta, gancho, texto, llamado, destino=None, foto=None, capas=Fa
     if not tel:  # sin teléfono: el sitio web va en grande y la cuenta abajo
         tel, web = web, m.get("usuario", "")
     else:
-        tel = "\u260E " + tel
+        tel = icono_tel(f_tel) + tel
     d.text((margen + 50, y), tel, font=f_tel, fill=c["principal"])
     y += 80
     d.text((margen + 50, y), web, font=f_web, fill=c["acento"])

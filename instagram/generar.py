@@ -441,7 +441,9 @@ def crear(m, estado, tipo, dia, hora, salida, pub=None):
                         especial=especial)
         if m.get("historias_video", True):  # video de 15 s con animación y música; la imagen queda de respaldo
             with tempfile.TemporaryDirectory() as tmp:
-                pista = lambda seg, golpe: musica.pista(carpeta.name, seg, Path(tmp) / "m.mp3", golpe)  # variante propia
+                pista = lambda seg, golpe, cortes=None: musica.pista(carpeta.name, seg, Path(tmp) / "m.mp3", golpe,
+                                                                     cortes=cortes)  # variante propia
+                pista.semilla = carpeta.name   # el estilo "neon" ajusta las escenas al pulso de esta variante
                 video.historia(c.etiqueta, c.gancho, c.texto, c.llamado, carpeta / "video.mp4",
                                foto=c.foto or None, musica=pista, especial=especial)
         (carpeta / "fecha.txt").write_text(f"{dia} {hora}\n")
@@ -503,7 +505,9 @@ def crear(m, estado, tipo, dia, hora, salida, pub=None):
 
     if tipo == "reel":
         with tempfile.TemporaryDirectory() as tmp:
-            pista = lambda seg, golpe: musica.pista(carpeta.name, seg, Path(tmp) / "m.mp3", golpe)  # variante propia
+            pista = lambda seg, golpe, cortes=None: musica.pista(carpeta.name, seg, Path(tmp) / "m.mp3", golpe,
+                                                                 cortes=cortes)  # variante propia
+            pista.semilla = carpeta.name   # el estilo "neon" ajusta las escenas al pulso de esta variante
             locs = None
             if locucion.disponible() and any(l.locucion.strip() for l in c.laminas):
                 locs = []

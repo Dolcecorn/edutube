@@ -40,6 +40,8 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID_LEGALMAIN: ${{ secrets.IG_USER_ID_LEGALMAIN }}
           IG_ACCESS_TOKEN_LEGALMAIN: ${{ secrets.IG_ACCESS_TOKEN_LEGALMAIN }}
+          IG_USER_ID_KVE: ${{ secrets.IG_USER_ID_KVE }}
+          IG_ACCESS_TOKEN_KVE: ${{ secrets.IG_ACCESS_TOKEN_KVE }}
           IG_API_HOST: ${{ vars.IG_API_HOST || 'graph.facebook.com' }}
           MEDIA_BASE_URL: ${{ vars.MEDIA_BASE_URL }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}

@@ -1,0 +1,47 @@
+# Baja los fondos diseñados en Canva que una tarea programada dejó en marca/fotos/pedidos.json
+# (enlaces firmados que vencen en horas) y los suma al banco de fotos del perfil. Corre en la misma rama
+# donde se subió el pedido.
+name: Fondos de Canva para Instagram
+
+on:
+  push:
+    paths:
+      - "instagram/marca/fotos/pedidos.json"
+      - "instagram/perfiles/*/marca/fotos/pedidos.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-fondos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  bajar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bajar fondos
+        run: |
+          pip install -q Pillow
+          fallo=0
+          for f in instagram/marca/fotos/pedidos.json instagram/perfiles/*/marca/fotos/pedidos.json; do
+            [ -e "$f" ] || continue
+            d=$(dirname "$(dirname "$(dirname "$f")")")
+            p=$([ "$d" = "instagram" ] && echo ahp || basename "$d")
+            echo "== $p"
+            PERFIL=$p python3 instagram/fondos_canva.py || fallo=1
+          done
+          echo "fallo=$fallo" >> "$GITHUB_ENV"
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add -A instagram
+          git diff --cached --quiet || git commit -m "Instagram: fondos de Canva al banco de fotos"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
+          exit $fallo

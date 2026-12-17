@@ -338,7 +338,7 @@ def componer(segundos=60.0, semilla=None, golpe=None, estilo=None):
     return np.stack([izq, der], axis=1)
 
 
-def guardar(audio, destino):
+def guardar(audio, destino, lufs=-17):
     destino = Path(destino)
     destino.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
@@ -348,14 +348,18 @@ def guardar(audio, destino):
             w.setsampwidth(2)
             w.setframerate(SR)
             w.writeframes((audio * 0.9 * 32767).astype("<i2").tobytes())
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", "loudnorm=I=-17:TP=-1.5",
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af", f"loudnorm=I={lufs}:TP=-1.5",
                         "-ar", str(SR), "-c:a", "libmp3lame", "-b:a", "192k", str(destino)], check=True)
     return destino
 
 
-def pista(semilla, segundos, destino, golpe=None, estilo=None):
+def pista(semilla, segundos, destino, golpe=None, estilo=None, cortes=None):
     """Compone y guarda la variante de una publicación (cada carpeta usa su nombre como semilla).
-    golpe: segundo del cierre (por ejemplo, cuando aparece el logo)."""
+    golpe: segundo del cierre (por ejemplo, cuando aparece el logo). cortes: cambios de escena (solo el
+    estilo "premium" los usa: la base se corta antes y entra con un golpe)."""
+    if (estilo or estilo_marca()) == "premium":   # ver musica_premium.py (KVE)
+        import musica_premium
+        return guardar(musica_premium.componer(segundos, semilla, golpe, cortes), destino, lufs=-14)
     return guardar(componer(segundos, semilla, golpe, estilo), destino)
 
 

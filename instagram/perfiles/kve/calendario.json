@@ -1,0 +1,48 @@
+{
+  "descripcion": "Calendario de contenidos de KVE Design Studio. Cuatro líneas: desarrollo web y presencia digital, marketing digital, automatización e IA, infraestructura y servicios TI (más software a medida e integraciones). 'publicaciones' fija tema y formato de un día concreto; si un día no tiene publicación fijada, generar.py elige el tema según el foco del día y el tema del mes. Las fechas marcadas 'confirmar' dependen de anuncios oficiales (CyberDay, Black Friday, CyberMonday).",
+  "region": "Todo Chile, atención online; clientes pymes, emprendedores y empresas",
+  "foco_semanal": {
+    "lunes": "Desarrollo web y presencia digital: sitios, landing pages, dominios, hosting, correos corporativos, SEO básico",
+    "martes": "Automatización e IA: chatbots, WhatsApp, reservas, cotizaciones, IA aplicada a procesos comerciales",
+    "miercoles": "Marketing digital: redes sociales, contenido, Meta Ads y captación de clientes",
+    "jueves": "Infraestructura TI: servidores Linux, respaldos, cloud y AWS, virtualización, soporte",
+    "viernes": "Software a medida, sistemas de gestión e integraciones (ERP como Odoo o SAP Business One)",
+    "sabado": "Consejo rápido y práctico de tecnología para emprendedores",
+    "domingo": "Pregunta frecuente de pymes sobre tecnología o un servicio de KVE Design Studio explicado simple"
+  },
+  "meses": {
+    "2026-12": {"tema": "Cierre de año y temporada navideña", "enfoque": "Sitio web y WhatsApp listos para las ventas de diciembre, respuestas automáticas en fiestas y vacaciones, respaldos antes de fin de año, planificar 2027"},
+    "2027-01": {"tema": "Planificar el año digital de tu empresa", "enfoque": "Diagnóstico de sitio, redes y sistemas; qué automatizar primero; presupuesto de marketing; ordenar dominios y correos"},
+    "2027-02": {"tema": "Que el negocio funcione aunque estés de vacaciones", "enfoque": "Chatbots y respuestas automáticas, reservas en línea, monitoreo y respaldos, contenido programado"},
+    "2027-03": {"tema": "Vuelta a la operación: ordenar procesos", "enfoque": "Sistemas de gestión, integraciones, dejar de copiar datos a mano, respaldos (Día Mundial del Backup)"},
+    "2027-04": {"tema": "Presencia digital que genera contactos", "enfoque": "Sitios que convierten, landing pages, formularios, botón de WhatsApp, SEO básico, Google y redes"},
+    "2027-05": {"tema": "Internet y ventas en línea", "enfoque": "Preparar el sitio y las campañas para el CyberDay, velocidad del sitio, Meta Ads con objetivo claro"},
+    "2027-06": {"tema": "Pymes más eficientes con tecnología", "enfoque": "IA aplicada a procesos comerciales, automatizar cotizaciones, redes sociales con constancia"},
+    "2027-07": {"tema": "Infraestructura que no falla", "enfoque": "Servidores, cloud, virtualización, documentación y soporte; Día del Administrador de Sistemas"},
+    "2027-08": {"tema": "Datos y clientes ordenados", "enfoque": "CRM y sistemas de gestión, integraciones con ERP, chatbots que registran datos"},
+    "2027-09": {"tema": "Fiestas Patrias y segundo semestre", "enfoque": "Campañas de temporada, atención automática en feriados largos, Día del Programador y software a medida"},
+    "2027-10": {"tema": "Seguridad y continuidad digital", "enfoque": "Mes de la ciberseguridad: respaldos, accesos, correos corporativos, actualizaciones del sitio y servidores"},
+    "2027-11": {"tema": "Preparar las ventas de fin de año", "enfoque": "Black Friday, sitio rápido, campañas en Meta Ads, WhatsApp con respuestas automáticas"},
+    "2027-12": {"tema": "Cierre de año y planificación", "enfoque": "Balance digital del año, respaldos, vacaciones con atención automática, planificar 2028"}
+  },
+  "fechas": [
+    {"desde": "2026-12-01", "hasta": "2026-12-24", "nombre": "Temporada navideña", "tipo": "temporada", "enfoque": "Ventas de fin de año: sitio web rápido, catálogo y WhatsApp listos, respuestas automáticas para no perder consultas"},
+    {"desde": "2026-12-25", "nombre": "Navidad", "tipo": "festividad", "anticipar": 1, "enfoque": "Saludo breve de KVE Design Studio y un consejo útil para la semana de fiestas (respuestas automáticas, respaldo de información)"},
+    {"desde": "2027-01-01", "nombre": "Año Nuevo", "tipo": "festividad", "anticipar": 1, "enfoque": "Saludo y propuesta concreta para partir el año: revisar sitio, redes y procesos que conviene automatizar"},
+    {"desde": "2027-01-28", "nombre": "Día Internacional de la Protección de Datos", "tipo": "tecnologia", "anticipar": 1, "enfoque": "Cuidar los datos de clientes en el sitio web, formularios, chatbots y correos; accesos y respaldos"},
+    {"desde": "2027-02-01", "hasta": "2027-02-28", "nombre": "Vacaciones de verano", "tipo": "temporada", "enfoque": "Atención automática y reservas en línea mientras el equipo descansa"},
+    {"desde": "2027-02-09", "nombre": "Día de Internet Segura", "tipo": "tecnologia", "anticipar": 1, "enfoque": "Contraseñas, accesos del equipo, correos sospechosos, actualizaciones del sitio"},
+    {"desde": "2027-03-15", "nombre": "Día Mundial de los Derechos del Consumidor", "tipo": "comercio", "anticipar": 1, "enfoque": "Información clara en el sitio web (precios, contacto, políticas) y atención rápida por WhatsApp"},
+    {"desde": "2027-03-31", "nombre": "Día Mundial del Backup", "tipo": "tecnologia", "anticipar": 1, "enfoque": "Respaldos de servidores, sitio web y correos: qué respaldar, dónde y cada cuánto, y probar que se pueden recuperar"},
+    {"desde": "2027-05-17", "nombre": "Día de Internet", "tipo": "tecnologia", "anticipar": 1, "enfoque": "Presencia digital de una pyme: sitio propio, dominio, correo corporativo y redes"},
+    {"desde": "2027-06-01", "hasta": "2027-06-03", "nombre": "CyberDay Chile (confirmar fechas)", "tipo": "comercio", "anticipar": 3, "confirmar": true, "enfoque": "Preparar el sitio, la velocidad, el stock y la atención por WhatsApp; campañas con objetivo claro"},
+    {"desde": "2027-06-27", "nombre": "Día de las Micro, Pequeñas y Medianas Empresas", "tipo": "comercio", "anticipar": 1, "enfoque": "Reconocer a las pymes y mostrar cómo la tecnología les ahorra tiempo (automatización, sitio web, gestión)"},
+    {"desde": "2027-06-30", "nombre": "Día Mundial de las Redes Sociales", "tipo": "marketing", "anticipar": 1, "enfoque": "Redes con estrategia: constancia, contenido útil, responder mensajes y medir"},
+    {"desde": "2027-07-30", "nombre": "Día del Administrador de Sistemas", "tipo": "tecnologia", "anticipar": 1, "enfoque": "El trabajo invisible que mantiene funcionando servidores, correos y sistemas; soporte y mantención"},
+    {"desde": "2027-09-13", "nombre": "Día del Programador", "tipo": "tecnologia", "anticipar": 1, "enfoque": "Software a medida e integraciones: qué problemas resuelve un desarrollo propio"},
+    {"desde": "2027-09-17", "hasta": "2027-09-19", "nombre": "Fiestas Patrias", "tipo": "festividad", "anticipar": 2, "enfoque": "Saludo y atención automática durante el feriado largo; campañas de temporada"},
+    {"desde": "2027-10-01", "hasta": "2027-10-31", "nombre": "Mes de la ciberseguridad", "tipo": "temporada", "enfoque": "Buenas prácticas de seguridad para pymes"},
+    {"desde": "2027-11-26", "hasta": "2027-11-29", "nombre": "Black Friday (confirmar fechas)", "tipo": "comercio", "anticipar": 3, "confirmar": true, "enfoque": "Sitio y campañas listos para alto tráfico, landing de ofertas, respuestas automáticas"}
+  ],
+  "publicaciones": []
+}
