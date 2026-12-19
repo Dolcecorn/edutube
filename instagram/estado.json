@@ -2,24 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-20 11:30",
-      "tipo": "historia",
-      "tema": "Fin de semana seguro: viajes largos con un familiar en recuperación",
-      "foto": "evento-downhill-ninos-1.jpg"
-    },
-    {
-      "fecha": "2026-11-20 15:30",
-      "tipo": "historia",
-      "tema": "Fin de semana seguro: cobertura para cicletadas y carreras",
-      "foto": "evento-downhill-ninos-2.jpg"
-    },
-    {
-      "fecha": "2026-11-20 20:30",
-      "tipo": "historia",
-      "tema": "Traslados entre clínicas y a centros de rehabilitación",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-21 09:00",
       "tipo": "post",
       "tema": "Diabetes en eventos deportivos: planificar la cobertura sanitaria",
@@ -983,6 +965,24 @@
       "tema": "Traslados para cirugía de cataratas",
       "foto": "noche-vespucio-vertical.jpg",
       "zona": true
+    },
+    {
+      "fecha": "2026-12-20 11:30",
+      "tipo": "historia",
+      "tema": "Traslado programado para Navidad",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-20 15:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño con acompañante",
+      "foto": "noche-costanera-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-20 20:30",
+      "tipo": "historia",
+      "tema": "Viaje navideño a otra ciudad",
+      "foto": "clinica-dia-vertical.jpg"
     }
   ]
 }
