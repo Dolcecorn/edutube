@@ -2,42 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-21 09:00",
-      "tipo": "post",
-      "tema": "Diabetes en eventos deportivos: planificar la cobertura sanitaria",
-      "foto": "clinica-dia-angulo-bajo.jpg",
-      "fotos": []
-    },
-    {
-      "fecha": "2026-11-21 18:30",
-      "tipo": "reel",
-      "tema": "Planificación inclusiva para eventos solidarios y masivos",
-      "foto": "noche-autopista-frente.mp4+dron-equipo-toldo-evento.mp4",
-      "fotos": [
-        "equipo-toldo-ruta-vertical.jpg",
-        "evento-ciclistas-vertical.jpg",
-        "equipo-toldo-cerros-vertical.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "dron-equipo-toldo-evento.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-21 11:30",
-      "tipo": "historia",
-      "tema": "Arriendo de ambulancia para eventos deportivos y masivos",
-      "foto": "urgencias-noche-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-21 15:30",
-      "tipo": "historia",
-      "tema": "Acompañante en traslados programados",
-      "foto": "interior-ambulancia-camilla.jpg"
-    },
-    {
       "fecha": "2026-11-21 20:30",
       "tipo": "historia",
       "tema": "Formas de pago y boleta en traslados",
@@ -983,6 +947,40 @@
       "tipo": "historia",
       "tema": "Navidad fuera de la residencia de adultos mayores",
       "foto": "clinica-dia-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-21 18:30",
+      "tipo": "reel",
+      "tema": "Traslado programado para reunir a un familiar con movilidad reducida en Navidad",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-autopista-frente.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias-palmeras.jpg",
+        "interior-ambulancia-camilla.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-autopista-frente.mp4",
+        "noche-ciudad-frente.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-21 11:30",
+      "tipo": "historia",
+      "tema": "Alta médica antes de Navidad",
+      "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-21 15:30",
+      "tipo": "historia",
+      "tema": "Traslados programados el 24 y 25 de diciembre",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-21 20:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño con acompañante",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }
