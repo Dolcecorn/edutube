@@ -2,28 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-21 20:30",
-      "tipo": "historia",
-      "tema": "Formas de pago y boleta en traslados",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-22 09:00",
-      "tipo": "carrusel",
-      "tema": "Qué preguntar antes de contratar un traslado familiar",
-      "foto": "clinica-dia-dos-ambulancias.jpg",
-      "fotos": [
-        "clinica-dia-angulo-bajo.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ]
-    },
-    {
-      "fecha": "2026-11-22 11:30",
-      "tipo": "historia",
-      "tema": "Información clave para trasladar a un familiar desde casa",
-      "foto": "noche-hospital-puerta-abierta-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-22 15:30",
       "tipo": "historia",
       "tema": "Traslados pediátricos para controles y exámenes",
@@ -981,6 +959,25 @@
       "tipo": "historia",
       "tema": "Traslado con oxígeno para la cena de Navidad",
       "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-22 11:30",
+      "tipo": "historia",
+      "tema": "Traslados programados para el 24 y 25 de diciembre",
+      "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-22 15:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño con un acompañante",
+      "foto": "noche-frente-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-22 20:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño a otras regiones",
+      "foto": "evento-ciclistas-vertical.jpg",
+      "zona": true
     }
   ]
 }
