@@ -960,6 +960,22 @@
       "tipo": "historia",
       "tema": "Cuánto antes agendar un traslado",
       "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-23 18:30",
+      "tipo": "reel",
+      "tema": "Qué incluye un traslado programado de Ambulancias AHP",
+      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "interior-ambulancia-camilla.jpg",
+        "clinica-dia-dos-ambulancias-palmeras.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-autopista-frente.mp4",
+        "noche-autopista-trasera.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ]
     }
   ]
 }
