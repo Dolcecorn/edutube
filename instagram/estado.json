@@ -2,42 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-22 15:30",
-      "tipo": "historia",
-      "tema": "Traslados pediátricos para controles y exámenes",
-      "foto": "noche-frente-balizas-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-22 20:30",
-      "tipo": "historia",
-      "tema": "Traslados programados en días de calor",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-22 18:30",
-      "tipo": "reel",
-      "tema": "Traslados programados para niños: cómo preparar el viaje",
-      "foto": "noche-autopista-trasera.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "interior-ambulancia-camilla.jpg",
-        "noche-frente-balizas-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "noche-autopista-trasera.mp4",
-        "noche-ciudad-frente.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ]
-    },
-    {
-      "fecha": "2026-11-23 09:00",
-      "tipo": "post",
-      "tema": "Primeros auxilios ante una quemadura leve",
-      "foto": "noche-clinica-las-condes-vertical.jpg",
-      "fotos": [],
-      "zona": true
-    },
-    {
       "fecha": "2026-11-23 18:30",
       "tipo": "reel",
       "tema": "Primeros auxilios: qué hacer ante un sangrado nasal",
@@ -978,6 +942,40 @@
       "tema": "Traslados de pacientes con Alzheimer o demencia",
       "foto": "clinica-dia-vertical.jpg",
       "zona": true
+    },
+    {
+      "fecha": "2026-12-23 18:30",
+      "tipo": "reel",
+      "tema": "Navidad en familia: traslado programado con acompañante",
+      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias-palmeras.jpg",
+        "clinica-atardecer-balizas.jpg"
+      ],
+      "clips": [
+        "noche-autopista-frente.mp4",
+        "noche-autopista-trasera.mp4",
+        "noche-clinica-las-condes-dron.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-23 11:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño para un familiar postrado",
+      "foto": "interior-ambulancia-camilla.jpg"
+    },
+    {
+      "fecha": "2026-12-23 15:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño entre domicilios",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-23 20:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño para visitar a familiares",
+      "foto": "noche-frente-balizas-vertical.jpg"
     }
   ]
 }
