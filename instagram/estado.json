@@ -944,38 +944,22 @@
       "zona": true
     },
     {
-      "fecha": "2026-12-23 18:30",
-      "tipo": "reel",
-      "tema": "Navidad en familia: traslado programado con acompañante",
-      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "clinica-dia-dos-ambulancias-palmeras.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "noche-autopista-trasera.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-23 11:30",
       "tipo": "historia",
-      "tema": "Traslado navideño para un familiar postrado",
+      "tema": "Traslado a casa de un familiar para la convalecencia",
       "foto": "interior-ambulancia-camilla.jpg"
     },
     {
       "fecha": "2026-12-23 15:30",
       "tipo": "historia",
-      "tema": "Traslado navideño entre domicilios",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
+      "tema": "Camilla o silla de ruedas según el paciente",
+      "foto": "noche-costanera-vertical.jpg"
     },
     {
       "fecha": "2026-12-23 20:30",
       "tipo": "historia",
-      "tema": "Traslado navideño para visitar a familiares",
-      "foto": "noche-frente-balizas-vertical.jpg"
+      "tema": "Cuánto antes agendar un traslado",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }

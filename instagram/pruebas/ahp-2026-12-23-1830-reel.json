@@ -1,0 +1,37 @@
+{
+  "tema": "Qué incluye un traslado programado de Ambulancias AHP",
+  "laminas": [
+    {
+      "titulo": "¿Qué incluye un traslado programado?",
+      "texto": "Esto es lo que va contigo en cada viaje.",
+      "foto": "noche-autopista-frente.mp4+noche-autopista-trasera.mp4",
+      "locucion": "¿Qué incluye un traslado programado? Esto es lo que va contigo en cada viaje."
+    },
+    {
+      "titulo": "Chofer y TENS a bordo",
+      "texto": "En cada traslado viajan un chofer y un técnico en enfermería con el paciente.",
+      "foto": "interior-ambulancia-camilla.jpg",
+      "locucion": "En cada traslado van un chofer y un técnico en enfermería, atentos al paciente durante todo el camino."
+    },
+    {
+      "titulo": "Equipo para viajar seguro",
+      "texto": "Oxígeno, saturómetro, toma de presión, DEA, camilla y silla de ruedas.",
+      "foto": "noche-clinica-las-condes-dron.mp4+noche-autopista-trasera.mp4",
+      "locucion": "Llevamos oxígeno, saturómetro, toma de presión y desfibrilador, además de camilla y silla de ruedas."
+    },
+    {
+      "titulo": "Un familiar puede acompañarlo",
+      "texto": "Y al final, boleta o factura para pedir el reembolso a tu Isapre o seguro.",
+      "foto": "clinica-dia-dos-ambulancias-palmeras.jpg",
+      "locucion": "Un familiar puede viajar con el paciente. Y al final, te damos boleta o factura para pedir el reembolso a tu Isapre o seguro."
+    },
+    {
+      "titulo": "Cotiza tu traslado",
+      "texto": "Somos de San Antonio, Quinta Región, y también trabajamos en la Región Metropolitana. +56 9 8748 2705 · www.ambulanciasahp.cl",
+      "foto": "clinica-atardecer-balizas.jpg",
+      "locucion": "Somos de San Antonio, en la Quinta Región, y también trabajamos en la Región Metropolitana. Cotiza tu traslado con Ambulancias AHP."
+    }
+  ],
+  "descripcion": "¿Qué incluye un traslado programado con Ambulancias AHP?\n\n• Un chofer y un técnico en enfermería (TENS) en cada traslado.\n• Oxígeno, saturómetro, toma de presión, DEA, camilla y silla de ruedas.\n• Un familiar puede viajar como acompañante.\n• Boleta o factura para pedir el reembolso a tu Isapre o seguro.\n\nSomos de la provincia de San Antonio, Litoral Central, Quinta Región, y también trabajamos en la Región Metropolitana.\n\nCotiza al +56 9 8748 2705 o en www.ambulanciasahp.cl.",
+  "hashtags": ["#TrasladoDePacientes", "#TrasladoProgramado", "#AmbulanciasChile", "#SanAntonio", "#QuintaRegion"]
+}
