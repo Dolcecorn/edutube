@@ -952,21 +952,21 @@
     {
       "fecha": "2026-12-24 11:30",
       "tipo": "historia",
-      "tema": "Saludo de Navidad y traslados programados para compartir en familia",
+      "tema": "Traslados el mismo 24 de diciembre",
       "foto": "noche-frente-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-24 15:30",
       "tipo": "historia",
-      "tema": "Traslado navideño entre domicilios",
-      "foto": "evento-ciclistas-vertical.jpg",
+      "tema": "Regreso a casa el 25 de diciembre",
+      "foto": "noche-costanera-vertical.jpg",
       "zona": true
     },
     {
       "fecha": "2026-12-24 20:30",
       "tipo": "historia",
-      "tema": "Traslado navideño para un familiar postrado",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Saludo de Nochebuena de Ambulancias AHP",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     }
   ]
 }
