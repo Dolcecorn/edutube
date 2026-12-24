@@ -941,39 +941,22 @@
       "foto": "equipo-toldo-cerros-vertical.jpg"
     },
     {
-      "fecha": "2026-12-25 18:30",
-      "tipo": "reel",
-      "tema": "Navidad en familia con un acompañante durante el traslado",
-      "foto": "dron-equipo-faena.mp4+noche-ciudad-frente.mp4",
-      "fotos": [
-        "equipo-toldo-dos-ambulancias.jpg",
-        "noche-clinica-las-condes-vertical.jpg",
-        "evento-ciclistas-vertical.jpg"
-      ],
-      "clips": [
-        "dron-equipo-faena.mp4",
-        "noche-ciudad-frente.mp4",
-        "dron-equipo-toldo-evento.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2026-12-25 11:30",
       "tipo": "historia",
       "tema": "Saludo de Navidad y traslados programados para reunir a la familia",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     },
     {
       "fecha": "2026-12-25 15:30",
       "tipo": "historia",
-      "tema": "Traslado navideño entre domicilios",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslados a controles entre Navidad y Año Nuevo",
+      "foto": "clinica-dia-vertical.jpg"
     },
     {
       "fecha": "2026-12-25 20:30",
       "tipo": "historia",
-      "tema": "Traslado navideño para reunirse con la familia",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
+      "tema": "Ambulancia para eventos de fin de año",
+      "foto": "evento-ciclistas-vertical.jpg"
     }
   ]
 }

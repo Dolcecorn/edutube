@@ -1,0 +1,37 @@
+{
+  "tema": "Saludo de Navidad de Ambulancias AHP",
+  "laminas": [
+    {
+      "titulo": "Feliz Navidad",
+      "texto": "Un saludo de toda la familia de Ambulancias AHP.",
+      "foto": "dron-equipo-faena.mp4+noche-ciudad-frente.mp4",
+      "locucion": "Feliz Navidad. Un saludo de toda la familia de Ambulancias AHP."
+    },
+    {
+      "titulo": "Una empresa familiar",
+      "texto": "Desde 2005 trasladamos pacientes desde San Antonio y el Litoral Central.",
+      "foto": "equipo-toldo-dos-ambulancias.jpg",
+      "locucion": "Somos una empresa familiar. Desde el año 2005 trasladamos pacientes desde San Antonio y el Litoral Central."
+    },
+    {
+      "titulo": "Gracias por su confianza",
+      "texto": "Este año nos dejaron acompañar a sus familias a controles, tratamientos y reencuentros.",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-ciudad-frente.mp4",
+      "locucion": "Gracias por su confianza. Este año nos dejaron acompañar a sus familias a controles, tratamientos y reencuentros."
+    },
+    {
+      "titulo": "Seguimos trabajando",
+      "texto": "También en estas fiestas hacemos traslados programados. Agenda con anticipación.",
+      "foto": "noche-clinica-las-condes-vertical.jpg",
+      "locucion": "También en estas fiestas seguimos haciendo traslados programados. Agenda con anticipación."
+    },
+    {
+      "titulo": "Feliz Navidad",
+      "texto": "Somos de San Antonio, Quinta Región, y también trabajamos en la Región Metropolitana. +56 9 8748 2705 · www.ambulanciasahp.cl",
+      "foto": "clinica-atardecer-balizas.jpg",
+      "locucion": "Somos de San Antonio, en la Quinta Región, y también trabajamos en la Región Metropolitana. Feliz Navidad les desea Ambulancias AHP."
+    }
+  ],
+  "descripcion": "Feliz Navidad de parte de toda la familia de Ambulancias AHP.\n\nSomos una empresa familiar y desde 2005 trasladamos pacientes desde la provincia de San Antonio, Litoral Central, Quinta Región. Gracias por confiarnos los traslados de sus familias este año: controles, tratamientos y reencuentros.\n\nTambién en estas fiestas seguimos haciendo traslados programados en la Quinta Región y la Región Metropolitana.\n\nAgenda al +56 9 8748 2705 o en www.ambulanciasahp.cl.",
+  "hashtags": ["#FelizNavidad", "#EmpresaFamiliar", "#TrasladoDePacientes", "#SanAntonio", "#QuintaRegion"]
+}
