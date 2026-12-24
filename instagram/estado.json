@@ -2,34 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-23 20:30",
-      "tipo": "historia",
-      "tema": "Traslados programados para controles de diabetes",
-      "foto": "noche-costanera-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-24 09:00",
-      "tipo": "carrusel",
-      "tema": "Guía para planificar un traslado fuera de la ciudad",
-      "foto": "noche-vespucio-vertical.jpg",
-      "fotos": [
-        "clinica-dia-dos-ambulancias-palmeras.jpg",
-        "noche-clinica-las-condes-vertical.jpg"
-      ]
-    },
-    {
-      "fecha": "2026-11-24 11:30",
-      "tipo": "historia",
-      "tema": "Traslado al domicilio tras el alta",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-24 15:30",
-      "tipo": "historia",
-      "tema": "Formas de pago y boleta para reembolso",
-      "foto": "noche-frente-balizas-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-24 20:30",
       "tipo": "historia",
       "tema": "Cobertura sanitaria para automovilismo, motocross y festivales",
@@ -967,6 +939,41 @@
       "tipo": "historia",
       "tema": "Saludo de Nochebuena de Ambulancias AHP",
       "foto": "equipo-toldo-cerros-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-25 18:30",
+      "tipo": "reel",
+      "tema": "Navidad en familia con un acompañante durante el traslado",
+      "foto": "dron-equipo-faena.mp4+noche-ciudad-frente.mp4",
+      "fotos": [
+        "equipo-toldo-dos-ambulancias.jpg",
+        "noche-clinica-las-condes-vertical.jpg",
+        "evento-ciclistas-vertical.jpg"
+      ],
+      "clips": [
+        "dron-equipo-faena.mp4",
+        "noche-ciudad-frente.mp4",
+        "dron-equipo-toldo-evento.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-25 11:30",
+      "tipo": "historia",
+      "tema": "Saludo de Navidad y traslados programados para reunir a la familia",
+      "foto": "evento-ciclistas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-25 15:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño entre domicilios",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-25 20:30",
+      "tipo": "historia",
+      "tema": "Traslado navideño para reunirse con la familia",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
     }
   ]
 }
