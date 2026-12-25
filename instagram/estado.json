@@ -947,21 +947,21 @@
     {
       "fecha": "2026-12-26 11:30",
       "tipo": "historia",
-      "tema": "Traslado programado a Santiago para Año Nuevo",
-      "foto": "punto-atencion-ruta-vertical.jpg",
+      "tema": "Traslado a un especialista en Santiago con espera",
+      "foto": "noche-vespucio-vertical.jpg",
       "zona": true
     },
     {
       "fecha": "2026-12-26 15:30",
       "tipo": "historia",
-      "tema": "Traslado programado con acompañante para Año Nuevo",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
+      "tema": "Traslado de un adulto mayor que se cambia de casa",
+      "foto": "interior-ambulancia-camilla.jpg"
     },
     {
       "fecha": "2026-12-26 20:30",
       "tipo": "historia",
-      "tema": "Cobertura para eventos de Año Nuevo",
-      "foto": "noche-vespucio-vertical.jpg"
+      "tema": "Formas de pago de un traslado",
+      "foto": "noche-frente-balizas-vertical.jpg"
     }
   ]
 }
