@@ -948,20 +948,20 @@
     {
       "fecha": "2026-12-27 11:30",
       "tipo": "historia",
-      "tema": "Traslado familiar para Año Nuevo",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslado a controles de cardiología",
+      "foto": "clinica-dia-vertical.jpg"
     },
     {
       "fecha": "2026-12-27 15:30",
       "tipo": "historia",
-      "tema": "Traslado programado de diálisis durante feriados",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
+      "tema": "Traslado a sesiones de quimioterapia",
+      "foto": "interior-ambulancia-camilla.jpg"
     },
     {
       "fecha": "2026-12-27 20:30",
       "tipo": "historia",
-      "tema": "Traslado de un familiar postrado para Año Nuevo",
-      "foto": "noche-costanera-vertical.jpg"
+      "tema": "Ida el 31 y regreso el 1 de enero",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
     }
   ]
 }

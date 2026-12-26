@@ -1,8 +1,8 @@
 {
-  "tema": "Traslado programado de diálisis durante feriados",
+  "tema": "Traslado a sesiones de quimioterapia",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Diálisis durante las fiestas?",
-  "texto": "Agenda tu traslado de ida o ida y vuelta para diálisis, con conductor y TENS. Así tu tratamiento no depende de encontrar transporte ese día.",
-  "llamado": "Cotiza tu traslado",
-  "foto": "noche-clinica-las-condes-vertical.jpg"
+  "gancho": "¿Sesiones de quimioterapia?",
+  "texto": "Agendamos el traslado de cada sesión, ida y vuelta, para que el paciente llegue cómodo y la familia no dependa de otro transporte.",
+  "llamado": "Agenda sus traslados",
+  "foto": "interior-ambulancia-camilla.jpg"
 }
