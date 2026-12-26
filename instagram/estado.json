@@ -2,24 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-25 11:30",
-      "tipo": "historia",
-      "tema": "Traslado a exámenes durante días de calor",
-      "foto": "equipo-toldo-cerros-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-25 15:30",
-      "tipo": "historia",
-      "tema": "Traslado a controles sin manejar con calor",
-      "foto": "noche-vespucio-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-25 20:30",
-      "tipo": "historia",
-      "tema": "Traslado programado de pacientes que usan oxígeno",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-25 18:30",
       "tipo": "reel",
       "tema": "Traslado de adultos mayores a controles en días de calor",
@@ -962,6 +944,24 @@
       "tipo": "historia",
       "tema": "Formas de pago de un traslado",
       "foto": "noche-frente-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-27 11:30",
+      "tipo": "historia",
+      "tema": "Traslado familiar para Año Nuevo",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-27 15:30",
+      "tipo": "historia",
+      "tema": "Traslado programado de diálisis durante feriados",
+      "foto": "noche-clinica-las-condes-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-27 20:30",
+      "tipo": "historia",
+      "tema": "Traslado de un familiar postrado para Año Nuevo",
+      "foto": "noche-costanera-vertical.jpg"
     }
   ]
 }
