@@ -1,8 +1,8 @@
 {
-  "tema": "Traslado de pacientes no críticos para Año Nuevo",
+  "tema": "Traslado programado a otra región",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Tu familiar no puede viajar en auto?",
-  "texto": "Para Año Nuevo, trasladamos pacientes no críticos entre domicilio, clínica u hospital; puede viajar un acompañante, según disponibilidad.",
+  "gancho": "¿Tu familiar debe viajar a otra región?",
+  "texto": "Hacemos traslados programados fuera de la Quinta Región y la Región Metropolitana, de ida o ida y vuelta.",
   "llamado": "Cotiza tu traslado",
-  "foto": "equipo-toldo-cerros-vertical.jpg"
+  "foto": "noche-frente-balizas-vertical.jpg"
 }
