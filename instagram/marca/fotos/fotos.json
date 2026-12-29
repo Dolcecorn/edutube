@@ -22,5 +22,8 @@
   {"archivo": "evento-downhill-ninos-3.jpg", "descripcion": "Largada de una carrera infantil de mountain bike con niños en fila, rampa de madera y ambulancia AHP estacionada a la derecha", "orientacion": "vertical", "solo_eventos": true},
   {"archivo": "evento-downhill-ninos-4.jpg", "descripcion": "Niños y familias en un evento de downhill en el cerro, ambulancia AHP con camilla naranja lista junto a la pista", "orientacion": "horizontal", "solo_eventos": true},
   {"archivo": "evento-downhill-ninos-5.jpg", "descripcion": "Competencia infantil de mountain bike con ambulancia AHP y camilla de rescate preparadas junto al circuito, tarde soleada", "orientacion": "horizontal", "solo_eventos": true},
-  {"archivo": "interior-ambulancia-camilla.jpg", "descripcion": "Interior equipado de una ambulancia AHP: camilla azul, asientos, gabinetes con insumos y tabla espinal", "orientacion": "vertical"}
+  {"archivo": "interior-ambulancia-camilla.jpg", "descripcion": "Interior equipado de una ambulancia AHP: camilla azul, asientos, gabinetes con insumos y tabla espinal", "orientacion": "vertical"},
+  {"archivo": "peugeot-noche-balizas-vertical.jpg", "descripcion": "Ambulancia AHP (Peugeot, San Antonio) estacionada de frente de noche con balizas rojas y azules encendidas, junto a un jardín", "orientacion": "vertical"},
+  {"archivo": "interior-ambulancia-dea-vertical.jpg", "descripcion": "Interior de una ambulancia AHP: camilla con cinturones, asiento del acompañante, desfibrilador (DEA) amarillo, oxígeno y aire acondicionado, de día", "orientacion": "vertical"},
+  {"archivo": "dea-equipo-vertical.jpg", "descripcion": "Primer plano del desfibrilador externo automático (DEA) amarillo que va en las ambulancias AHP. Úsala solo para mostrar el equipamiento a bordo, nunca como instrucción de primeros auxilios", "orientacion": "vertical"}
 ]
