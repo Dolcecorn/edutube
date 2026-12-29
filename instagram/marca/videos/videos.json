@@ -4,5 +4,6 @@
   {"archivo": "noche-autopista-frente.mp4", "descripcion": "Ambulancia AHP de frente por autopista de noche con balizas encendidas", "grupo": "noche-ruta"},
   {"archivo": "noche-clinica-las-condes-dron.mp4", "descripcion": "Toma de dron: ambulancia AHP (Hyundai) saliendo de Clínica Las Condes de noche, balizas encendidas, calle mojada", "grupo": "clinica"},
   {"archivo": "dron-equipo-toldo-evento.mp4", "descripcion": "Toma de dron que se eleva sobre el equipo AHP sentado bajo un toldo azul entre dos ambulancias AHP, cobertura de evento deportivo, de día nublado", "grupo": "evento"},
-  {"archivo": "dron-equipo-faena.mp4", "descripcion": "Toma de dron que se eleva sobre dos integrantes del equipo AHP con casco y chaleco reflectante frente a una ambulancia AHP, cobertura de una faena de obra, de día", "recorte": "832:1010:0:0", "grupo": "faena"}
+  {"archivo": "dron-equipo-faena.mp4", "descripcion": "Toma de dron que se eleva sobre dos integrantes del equipo AHP con casco y chaleco reflectante frente a una ambulancia AHP, cobertura de una faena de obra, de día", "recorte": "832:1010:0:0", "grupo": "faena"},
+  {"archivo": "peugeot-noche-balizas.mp4", "descripcion": "Ambulancia AHP (Peugeot) estacionada de frente de noche, con balizas rojas y azules encendidas, junto a un jardín", "recorte": "720:1200:0:0", "grupo": "noche-estacionada"}
 ]
