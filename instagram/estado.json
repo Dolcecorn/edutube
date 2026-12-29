@@ -2,41 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-27 18:30",
-      "tipo": "reel",
-      "tema": "Fin de semana seguro: evita que un paciente viaje en auto",
-      "foto": "noche-ciudad-frente.mp4+noche-autopista-trasera.mp4",
-      "fotos": [
-        "noche-vespucio-vertical.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg",
-        "noche-frente-balizas-vertical.jpg"
-      ],
-      "clips": [
-        "noche-ciudad-frente.mp4",
-        "noche-autopista-trasera.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-27 11:30",
-      "tipo": "historia",
-      "tema": "Viajes programados para pacientes este fin de semana",
-      "foto": "noche-costanera-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-27 15:30",
-      "tipo": "historia",
-      "tema": "Cobertura para actividades deportivas de fin de semana",
-      "foto": "evento-ciclistas-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-27 20:30",
-      "tipo": "historia",
-      "tema": "Fin de semana seguro: medicamentos y conducción",
-      "foto": "equipo-toldo-ruta-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-28 18:30",
       "tipo": "reel",
       "tema": "Acceso despejado para ambulancias en eventos",
@@ -948,6 +913,41 @@
       "tema": "Traslado para una hospitalización programada en enero",
       "foto": "noche-clinica-las-condes-vertical.jpg",
       "zona": true
+    },
+    {
+      "fecha": "2026-12-30 18:30",
+      "tipo": "reel",
+      "tema": "Año Nuevo: planifica tus traslados de enero",
+      "foto": "dron-equipo-toldo-evento.mp4+noche-ciudad-frente.mp4",
+      "fotos": [
+        "clinica-dia-dos-ambulancias-palmeras.jpg",
+        "clinica-atardecer-balizas.jpg",
+        "clinica-dia-angulo-bajo.jpg"
+      ],
+      "clips": [
+        "dron-equipo-toldo-evento.mp4",
+        "noche-ciudad-frente.mp4",
+        "dron-equipo-faena.mp4"
+      ],
+      "zona": true
+    },
+    {
+      "fecha": "2026-12-30 11:30",
+      "tipo": "historia",
+      "tema": "Regreso de vacaciones con traslado programado",
+      "foto": "noche-costanera-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-30 15:30",
+      "tipo": "historia",
+      "tema": "Viaje de vacaciones con movilidad reducida después de Año Nuevo",
+      "foto": "punto-atencion-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-30 20:30",
+      "tipo": "historia",
+      "tema": "Traslado de alta médica el 1 de enero",
+      "foto": "equipo-toldo-ruta-vertical.jpg"
     }
   ]
 }
