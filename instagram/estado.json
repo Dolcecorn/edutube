@@ -2,35 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-28 18:30",
-      "tipo": "reel",
-      "tema": "Acceso despejado para ambulancias en eventos",
-      "foto": "noche-autopista-frente.mp4+dron-equipo-toldo-evento.mp4",
-      "fotos": [
-        "noche-clinica-las-condes-vertical.jpg",
-        "equipo-toldo-dos-ambulancias.jpg",
-        "clinica-dia-dos-ambulancias-palmeras.jpg"
-      ],
-      "clips": [
-        "noche-autopista-frente.mp4",
-        "dron-equipo-toldo-evento.mp4",
-        "noche-clinica-las-condes-dron.mp4"
-      ],
-      "zona": true
-    },
-    {
-      "fecha": "2026-11-28 11:30",
-      "tipo": "historia",
-      "tema": "Cobertura sanitaria para actividades deportivas y comunitarias",
-      "foto": "evento-downhill-ninos-2.jpg"
-    },
-    {
-      "fecha": "2026-11-28 15:30",
-      "tipo": "historia",
-      "tema": "Traslados entre clínicas y a rehabilitación",
-      "foto": "clinica-dia-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-28 20:30",
       "tipo": "historia",
       "tema": "Traslado de pacientes postrados a controles",
@@ -948,6 +919,25 @@
       "tipo": "historia",
       "tema": "Traslado de alta médica el 1 de enero",
       "foto": "equipo-toldo-ruta-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-31 11:30",
+      "tipo": "historia",
+      "tema": "Saludo de Año Nuevo de Ambulancias AHP",
+      "foto": "peugeot-noche-balizas-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-31 15:30",
+      "tipo": "historia",
+      "tema": "Traslados programados durante Año Nuevo",
+      "foto": "interior-ambulancia-dea-vertical.jpg"
+    },
+    {
+      "fecha": "2026-12-31 20:30",
+      "tipo": "historia",
+      "tema": "Saludo de cierre de año",
+      "foto": "dea-equipo-vertical.jpg",
+      "zona": true
     }
   ]
 }
