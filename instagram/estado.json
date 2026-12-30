@@ -923,20 +923,20 @@
     {
       "fecha": "2026-12-31 11:30",
       "tipo": "historia",
-      "tema": "Saludo de Año Nuevo de Ambulancias AHP",
-      "foto": "peugeot-noche-balizas-vertical.jpg"
+      "tema": "Equipamiento a bordo de cada ambulancia",
+      "foto": "interior-ambulancia-dea-vertical.jpg"
     },
     {
       "fecha": "2026-12-31 15:30",
       "tipo": "historia",
-      "tema": "Traslados programados durante Año Nuevo",
-      "foto": "interior-ambulancia-dea-vertical.jpg"
+      "tema": "Traslados desde las comunas del Litoral Central",
+      "foto": "peugeot-noche-balizas-vertical.jpg"
     },
     {
       "fecha": "2026-12-31 20:30",
       "tipo": "historia",
       "tema": "Saludo de cierre de año",
-      "foto": "dea-equipo-vertical.jpg",
+      "foto": "noche-clinica-las-condes-vertical.jpg",
       "zona": true
     }
   ]
