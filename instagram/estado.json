@@ -905,39 +905,22 @@
       "zona": true
     },
     {
-      "fecha": "2027-01-01 18:30",
-      "tipo": "reel",
-      "tema": "Año Nuevo: traslados programados con acompañante",
-      "foto": "peugeot-noche-balizas.mp4+noche-autopista-frente.mp4",
-      "fotos": [
-        "dea-equipo-vertical.jpg",
-        "clinica-dia-angulo-bajo.jpg",
-        "clinica-atardecer-balizas.jpg"
-      ],
-      "clips": [
-        "peugeot-noche-balizas.mp4",
-        "noche-autopista-frente.mp4",
-        "noche-autopista-trasera.mp4"
-      ],
-      "zona": true
-    },
-    {
       "fecha": "2027-01-01 11:30",
       "tipo": "historia",
-      "tema": "Traslado programado a exámenes después de Año Nuevo",
-      "foto": "dea-equipo-vertical.jpg"
+      "tema": "Saludo del 1 de enero",
+      "foto": "equipo-toldo-cerros-vertical.jpg"
     },
     {
       "fecha": "2027-01-01 15:30",
       "tipo": "historia",
-      "tema": "Traslados programados para Año Nuevo",
-      "foto": "punto-atencion-ruta-vertical.jpg"
+      "tema": "Traslado desde una casa de veraneo a un control",
+      "foto": "noche-costanera-vertical.jpg"
     },
     {
       "fecha": "2027-01-01 20:30",
       "tipo": "historia",
-      "tema": "Año Nuevo: agenda tus traslados de enero",
-      "foto": "evento-ciclistas-vertical.jpg"
+      "tema": "Qué datos tener a mano para cotizar",
+      "foto": "noche-vespucio-vertical.jpg"
     }
   ]
 }
