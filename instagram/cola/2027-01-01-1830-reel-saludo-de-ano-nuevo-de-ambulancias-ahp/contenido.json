@@ -1,0 +1,43 @@
+{
+  "tema": "Saludo de Año Nuevo de Ambulancias AHP",
+  "laminas": [
+    {
+      "titulo": "Feliz Año Nuevo",
+      "texto": "Ambulancias AHP les desea un 2027 con salud y encuentros.",
+      "foto": "peugeot-noche-balizas.mp4+noche-autopista-frente.mp4",
+      "locucion": "Feliz Año Nuevo. Ambulancias AHP les desea un dos mil veintisiete con salud y muchos encuentros."
+    },
+    {
+      "titulo": "Más de 20 años en ruta",
+      "texto": "Una empresa familiar de San Antonio, trasladando pacientes desde 2005.",
+      "foto": "clinica-dia-dos-ambulancias-palmeras.jpg",
+      "locucion": "Somos una empresa familiar de San Antonio, y llevamos más de veinte años trasladando pacientes."
+    },
+    {
+      "titulo": "Gracias por 2026",
+      "texto": "Gracias por confiarnos a sus familias en cada viaje.",
+      "foto": "noche-autopista-trasera.mp4+noche-autopista-frente.mp4",
+      "locucion": "Gracias por confiarnos a sus familias en cada viaje de este año."
+    },
+    {
+      "titulo": "En 2027 seguimos contigo",
+      "texto": "Traslados programados a clínicas, hospitales y domicilios, con chofer y TENS.",
+      "foto": "clinica-dia-angulo-bajo.jpg",
+      "locucion": "En este nuevo año seguimos haciendo traslados programados a clínicas, hospitales y domicilios, siempre con chofer y TENS."
+    },
+    {
+      "titulo": "Feliz 2027",
+      "texto": "Somos de San Antonio, Quinta Región, y también trabajamos en la Región Metropolitana. +56 9 8748 2705 · www.ambulanciasahp.cl",
+      "foto": "clinica-atardecer-balizas.jpg",
+      "locucion": "Somos de San Antonio, en la Quinta Región, y también trabajamos en la Región Metropolitana. Feliz dos mil veintisiete les desea Ambulancias AHP."
+    }
+  ],
+  "descripcion": "¡Feliz Año Nuevo! Toda la familia de Ambulancias AHP les desea un 2027 con salud y muchos encuentros.\n\nSomos una empresa familiar de la provincia de San Antonio, Litoral Central, Quinta Región, y llevamos más de 20 años trasladando pacientes. Gracias por confiarnos a sus familias durante 2026.\n\nEste año seguimos con traslados programados a clínicas, hospitales y domicilios en la Quinta Región y la Región Metropolitana.\n\nAgenda al +56 9 8748 2705 o en www.ambulanciasahp.cl.",
+  "hashtags": [
+    "#FelizAñoNuevo",
+    "#EmpresaFamiliar",
+    "#TrasladoDePacientes",
+    "#SanAntonio",
+    "#QuintaRegion"
+  ]
+}
