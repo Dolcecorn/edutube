@@ -2,24 +2,6 @@
   "ultimo_tipo": "reel",
   "historial": [
     {
-      "fecha": "2026-11-29 20:30",
-      "tipo": "historia",
-      "tema": "Formas de pago y boleta para reembolso",
-      "foto": "noche-vespucio-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-30 11:30",
-      "tipo": "historia",
-      "tema": "Traslados a curaciones",
-      "foto": "noche-clinica-las-condes-vertical.jpg"
-    },
-    {
-      "fecha": "2026-11-30 15:30",
-      "tipo": "historia",
-      "tema": "Primeros auxilios ante un cuerpo extraño en el ojo",
-      "foto": "punto-atencion-ruta-vertical.jpg"
-    },
-    {
       "fecha": "2026-11-30 20:30",
       "tipo": "historia",
       "tema": "Traslado a controles de traumatología",
@@ -937,6 +919,25 @@
         "noche-autopista-trasera.mp4",
         "peugeot-noche-balizas.mp4"
       ]
+    },
+    {
+      "fecha": "2027-01-02 11:30",
+      "tipo": "historia",
+      "tema": "Traslado de pacientes no críticos durante el verano",
+      "foto": "dea-equipo-vertical.jpg"
+    },
+    {
+      "fecha": "2027-01-02 15:30",
+      "tipo": "historia",
+      "tema": "Cobertura sanitaria para eventos deportivos de verano",
+      "foto": "evento-ciclistas-vertical.jpg",
+      "zona": true
+    },
+    {
+      "fecha": "2027-01-02 20:30",
+      "tipo": "historia",
+      "tema": "Traslados programados durante las vacaciones con acompañante",
+      "foto": "punto-atencion-ruta-vertical.jpg"
     }
   ]
 }
