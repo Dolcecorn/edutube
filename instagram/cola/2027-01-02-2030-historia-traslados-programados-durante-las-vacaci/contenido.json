@@ -1,8 +1,8 @@
 {
-  "tema": "Traslados programados durante las vacaciones con acompañante",
+  "tema": "Traslado a kinesiología después de una operación de cadera",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Control médico durante tus vacaciones?",
-  "texto": "Ambulancias AHP realiza traslados a controles, exámenes y hospitales. Puede viajar un acompañante durante el trayecto.",
-  "llamado": "Cotiza tu traslado",
-  "foto": "punto-atencion-ruta-vertical.jpg"
+  "gancho": "¿Operación de cadera reciente?",
+  "texto": "Lo llevamos a sus sesiones de kinesiología y lo traemos de vuelta, en camilla o silla de ruedas, con chofer y TENS.",
+  "llamado": "Agenda sus traslados",
+  "foto": "interior-ambulancia-camilla.jpg"
 }
