@@ -1,8 +1,8 @@
 {
-  "tema": "Traslado de pacientes postrados en verano",
+  "tema": "Traslado de regreso a casa desde la clínica tras un parto con complicaciones",
   "etiqueta": "SERVICIO",
-  "gancho": "¿Tu familiar postrado debe salir?",
-  "texto": "Ambulancias AHP lo traslada desde el domicilio a una clínica en camilla, con conductor y TENS. Puede viajar un acompañante.",
+  "gancho": "¿Alta después de una cesárea complicada?",
+  "texto": "Si la mamá aún no puede ir sentada en auto, la llevamos a casa en camilla, con chofer y TENS.",
   "llamado": "Cotiza tu traslado",
-  "foto": "punto-atencion-ruta-vertical.jpg"
+  "foto": "noche-clinica-las-condes-vertical.jpg"
 }
